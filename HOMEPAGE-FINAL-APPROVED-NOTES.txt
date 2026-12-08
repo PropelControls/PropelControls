@@ -1,0 +1,24 @@
+PROPEL CONTROLS — FINAL HOMEPAGE UPDATE
+
+This is a separate working copy based on the Phase 2 homepage-redesign package.
+The original Phase 2 baseline, Phase 1 package, and GitHub repository have not been changed.
+
+Homepage changes:
+- Hero now welcomes new projects, existing systems, and future work.
+- Our Approach: “Automation for What’s Next” with broad project lifecycle wording.
+- Process remains Understand / Improve / Integrate / Advance.
+- Our Capabilities includes Electrical & Control Design, PLC & Control Systems, HMI & SCADA, Industrial Networks, Safety Systems, and Commissioning & Support.
+- Technologies & Brands is a separate section linking to technology.html and reuses the existing automation-brands asset.
+- Industries We Support is a separate section linking to industries.html.
+- CTA invites both new projects and improvements to existing systems.
+- Section numbering is sequential.
+
+Preservation:
+- Other page HTML files, original-source files, and original assets are retained from the previous Phase 2 homepage-redesign package.
+- CSS changes are scoped to the new homepage classes.
+- Preview-Website.bat opens index.html directly to avoid a rebuild overwriting the homepage.
+
+Review status:
+- HTML structure, internal local links, asset references, and archive integrity should be checked before sharing.
+- Browser-based rendered visual verification may be unavailable in this environment; please review the local website in a browser before publishing.
+- No changes have been pushed to GitHub.

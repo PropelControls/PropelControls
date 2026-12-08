@@ -1,0 +1,21 @@
+PROPEL CONTROLS — HOMEPAGE REDESIGN
+
+Scope implemented
+- Homepage only: index.html plus homepage-scoped CSS rules in style.css.
+- Kept existing logo, brand colours, hero image, header, footer, and navigation.
+- Replaced eight large service cards with four compact capability links.
+- Kept the approach section and compacted the four-step process.
+- Removed the separate five-card technology preview; technology details remain on technology.html.
+- Kept the What Matters heading and four compact labels.
+- Kept the final contact call to action.
+- Minor wording edit: condensed the What Matters supporting paragraph to one existing sentence.
+- Other page HTML files, JavaScript, original-source backup, and assets were copied unchanged from the Phase 2 desktop baseline.
+- Preview-Website.bat opens the prepared homepage directly so the build script does not overwrite it from the original-source backup.
+
+Verification limits
+- HTML parser and local-link checks performed.
+- CSS braces and duplicate asset preservation checked.
+- ZIP integrity checked after packaging.
+- Browser rendering remains unavailable in the development environment due to an administrator restriction; visual appearance must be confirmed on the user's Windows computer.
+- Mobile layout has only basic responsive safety for the new components; the dedicated mobile/tablet optimisation stage remains outstanding.
+- Phase 1 baseline and GitHub were not modified.

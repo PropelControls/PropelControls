@@ -1,0 +1,20 @@
+Propel Controls website — Revision 5
+
+Built from Revision 4 in a separate local review folder. Revision 3 and Revision 4 were not overwritten.
+
+Homepage changes:
+- Clarified the hero proposition with “Industrial Automation & Control Systems” and “Electrical & Automation Engineering”.
+- Replaced the generic hero sentence with a plain-language explanation of design, development, integration and commissioning for new projects, existing equipment and plant upgrades.
+- Made “Discuss your project” the primary hero action and linked “Explore our capabilities” directly to the homepage capabilities section.
+- Added concise, practical explanations under each of the six service links so visitors can quickly understand what each service covers.
+- Refined the four approach-step descriptions to explain the work in more client-oriented language.
+- Tightened homepage section padding and content gaps modestly while preserving more space in the hero and dark CTA.
+- Increased the process-grid gap and repositioned transition arrows to give icons more breathing room.
+- Preserved the existing brand colours, logo assets, section backgrounds, navigation and CTA image treatment.
+- Did not invent testimonials, project case studies, certifications or claims. A genuine project example can be added later if you provide approved details and imagery.
+
+Validation:
+- Source changes and expected content strings checked.
+- ZIP archive integrity checked after packaging.
+- Browser rendering was not visually confirmed in this environment.
+- GitHub was not changed.

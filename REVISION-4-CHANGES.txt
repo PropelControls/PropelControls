@@ -1,0 +1,9 @@
+Propel Controls website — Revision 4
+
+Changes made to the local review copy only:
+- Kept “01 — OUR APPROACH”.
+- Removed “HOW WE WORK” entirely.
+- Replaced the Improve gear icon with a lightbulb icon.
+- Moderately reduced vertical padding in the main homepage sections to reduce scrolling while preserving readability.
+- Kept the existing alternating white / pale-blue section backgrounds and dark navy CTA; no brand color changes.
+- GitHub was not changed. The Revision 3 archive and source directory were not overwritten.

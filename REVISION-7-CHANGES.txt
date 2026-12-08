@@ -1,0 +1,7 @@
+Revision 7 changes
+===================
+- Updated the Electrical & Control Design icon to a monochrome outline drawing inspired by the user-provided reference.
+- Updated the PLC & Control Systems icon to a modular PLC rack/chassis with a CPU module on the left and three I/O modules on the right.
+- Removed the enclosing outer square/frame from both icons while retaining the internal module outlines.
+- Kept the five homepage services and their approved wording unchanged.
+- Preserved all other website content and assets from Revision 6.

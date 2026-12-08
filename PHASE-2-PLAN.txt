@@ -1,0 +1,19 @@
+PROPEL CONTROLS — PHASE 2
+Desktop visual consistency first; mobile/tablet optimisation last
+
+BASELINE AND SAFETY
+- Created as a separate copy of Phase 1.
+- Phase 1 remains the untouched baseline.
+- GitHub has not been changed.
+- Preserve existing wording, logo, colours, and image assets.
+- Do not redesign the brand or introduce new pages/features.
+
+APPROVED ORDER
+1. Desktop layout and consistency across all six pages.
+2. Review shared spacing, typography, cards, section alignment, and image proportions.
+3. Verify pages and changes before calling desktop work complete.
+4. Perform a dedicated mobile/tablet optimisation pass last; avoid editing responsive media-query rules during desktop work.
+5. Package the local test copy for user review before any GitHub upload.
+
+VERIFICATION NOTE
+A browser rendering attempt in the working environment was blocked by an administrator restriction. Therefore visual verification is still pending. Code-level inspection is not a substitute for viewing the rendered pages.

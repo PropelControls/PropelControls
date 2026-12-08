@@ -1,0 +1,14 @@
+PROPEL CONTROLS — REVISION 6
+
+Homepage services updated to five items, removing Commissioning & Support from the homepage list so it can be covered on a dedicated page.
+
+Five homepage service items and wording:
+1. Electrical & Control Design — Control panels, electrical schematics, field devices and I/O design.
+2. PLC & Control Systems — PLC software development, process automation, data acquisition and batch control.
+3. HMI & SCADA — Operator interface development, process visualisation, alarms, trends and reporting.
+4. Industrial Networks — Industrial communication setup, device integration and network diagnostics.
+5. Safety Systems — Safety control integration, interlocks and machine safety functions.
+
+Added consistent monochrome outline SVG icons to the homepage service list, including a modular PLC rack/chassis icon inspired by the user-provided reference. Kept the existing site structure and other pages/assets. Commissioning & Support content remains elsewhere in the website files and was removed only from the homepage services list.
+
+This revision is local only. No GitHub changes were made. Visual browser verification was not possible in this environment; HTML/CSS content and ZIP integrity were checked.

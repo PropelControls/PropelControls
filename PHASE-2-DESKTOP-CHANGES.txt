@@ -1,0 +1,21 @@
+PROPEL CONTROLS — PHASE 2 DESKTOP CHANGES
+
+STATUS
+- Balanced desktop-only CSS refinements have been added to style.css.
+- The work is isolated in a new @media (min-width: 1001px) block at the end of the stylesheet.
+- Existing @media blocks and their contents were not edited.
+- No HTML wording, page links, logo, colours, image assets, or JavaScript were intentionally changed.
+- Phase 1 remains the separate baseline; GitHub was not changed.
+
+CHANGES
+1. Increased and standardised desktop section vertical spacing.
+2. Refined desktop heading, intro, and paragraph measures/line-height for readability.
+3. Made service cards use a consistent vertical layout and aligned their description text toward the bottom.
+4. Standardised gaps and padding across technology, industry, and related card grids without changing their column counts.
+5. Refined spacing in the desktop contact layout and form.
+6. Kept all additions behind the 1001px minimum-width condition so existing tablet/mobile CSS is not overridden by these new rules.
+
+VERIFICATION LIMITS
+- Static/code-level checks can confirm file structure and that existing media-query blocks are unchanged.
+- Browser rendering was blocked by an administrator restriction in the development environment, so rendered appearance has not been independently verified here.
+- Please test the ZIP locally at desktop width and report any page/section that looks worse, over-spaced, cramped, or misaligned before treating this stage as approved.

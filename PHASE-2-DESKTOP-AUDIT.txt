@@ -1,0 +1,34 @@
+PROPEL CONTROLS — PHASE 2 DESKTOP AUDIT
+Code-level review of the Phase 1 local files (not a rendered visual review)
+
+PAGES REVIEWED
+- index.html
+- solutions.html
+- technology.html
+- industries.html
+- about.html
+- contact.html
+- Shared style.css and script.js
+
+STRUCTURE CHECKS
+- Each page has one header, one main region, one footer, and one H1.
+- All locally referenced image files checked during the prior Phase 1 audit were present.
+- The six pages use a shared stylesheet and common header/footer components.
+- Existing responsive rules are grouped in @media blocks at 1000px and 760px, with a further small-screen footer rule near the end of the stylesheet.
+
+DESKTOP-FOCUSED AREAS TO REVIEW
+1. Vertical rhythm: base sections use 40px vertical padding, while other repeated sections use 50px or 70px. Review whether repeated section types can feel more consistent without flattening deliberate page differences.
+2. Heading and intro alignment: section-head, split, how-work-header, and matters-header use different layouts and gaps. Review alignment and whitespace consistency on desktop.
+3. Card layouts: service and industry grids use four columns; the technology preview uses five. Review card padding, heading spacing, and visual balance while preserving content and page intent.
+4. Hero consistency: all main pages use the common .page-hero system, but page-specific content lengths and image compositions need rendered review before changing heights or image positioning.
+5. Shared navigation/footer: keep the Phase 1 shared markup and styling; only consider small desktop spacing/consistency refinements if rendered review demonstrates a need.
+6. Focus and interaction: preserve existing hover/focus behavior; do not introduce functionality or change link destinations.
+
+GUARDRAILS
+- No wording edits, logo changes, palette changes, image swaps, or new pages/features.
+- Do not change @media rules during desktop work; mobile/tablet optimisation is the final stage.
+- Do not claim visual issues are confirmed from CSS alone.
+- Browser rendering was blocked by an administrator restriction in this environment. Rendered review remains pending, so proposed CSS changes should be conservative and reversible.
+
+RECOMMENDED NEXT ACTION
+Before changing CSS, share this audit and the proposed scope with the user. Once approved, implement a small, reversible desktop-only override section outside existing media-query blocks, then run code-level checks and arrange rendered review before mobile/tablet work.

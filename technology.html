@@ -1,4 +1,4 @@
-
+```html
 <!doctype html>
 <html lang="en">
 
@@ -18,23 +18,24 @@
 <body>
 
 <header class="header">
-
-    <a class="brand" href="index.html">
+    <a class="brand" href="index.html" aria-label="Propel Controls home">
         <img src="assets/LogoBlue.png" alt="Propel Controls logo">
     </a>
 
-    <button class="menu" aria-label="Toggle navigation">☰</button>
+    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
+        <span aria-hidden="true">☰</span>
+    </button>
 
-    <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="solutions.html">Solutions</a>
-        <a href="industries.html">Industries</a>
-        <a href="technology.html" class="active">Technology</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="solutions.html" data-page="solutions.html">Solutions</a>
+        <a href="industries.html" data-page="industries.html">Industries</a>
+        <a href="technology.html" data-page="technology.html" class="active" aria-current="page">Technology</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
     </nav>
-
 </header>
+
 
 
 <main>
@@ -121,50 +122,30 @@
      TECHNOLOGY AREAS
      ===================================================== -->
 
-
 <section class="dark section">
+
     <div class="section-container">
 
-        <p class="eyebrow">TECHNOLOGY AREAS</p>
+        <p class="eyebrow">
+            TECHNOLOGY AREAS
+        </p>
 
         <h2>
             The technologies behind<br>
             modern automation.
         </h2>
 
+
         <div class="technology-detail-grid">
 
-            <!-- 01 -->
+
             <article class="technology-detail-card">
 
                 <span class="service-number">01</span>
 
-                <h3>Electrical &amp; Control</h3>
-
-                <p>
-                    Electrical control systems that connect automation
-                    equipment, control devices and field components into
-                    a working system.
-                </p>
-
-                <ul>
-                    <li>Control panels</li>
-                    <li>Motor control</li>
-                    <li>Control circuits</li>
-                    <li>I/O systems</li>
-                    <li>Sensors &amp; actuators</li>
-                    <li>Electrical interfaces</li>
-                </ul>
-
-            </article>
-
-
-            <!-- 02 -->
-            <article class="technology-detail-card">
-
-                <span class="service-number">02</span>
-
-                <h3>PLC &amp; Control Systems</h3>
+                <h3>
+                    PLC &amp; Control Systems
+                </h3>
 
                 <p>
                     Control systems that coordinate equipment,
@@ -183,12 +164,13 @@
             </article>
 
 
-            <!-- 03 -->
             <article class="technology-detail-card">
 
-                <span class="service-number">03</span>
+                <span class="service-number">02</span>
 
-                <h3>HMI &amp; Visualisation</h3>
+                <h3>
+                    HMI &amp; Visualisation
+                </h3>
 
                 <p>
                     Clear system information that helps operators
@@ -198,21 +180,22 @@
                 <ul>
                     <li>HMI development</li>
                     <li>Operator interfaces</li>
-                    <li>SCADA</li>
                     <li>Alarms</li>
                     <li>Status information</li>
                     <li>Diagnostics</li>
+                    <li>System visibility</li>
                 </ul>
 
             </article>
 
 
-            <!-- 04 -->
             <article class="technology-detail-card">
 
-                <span class="service-number">04</span>
+                <span class="service-number">03</span>
 
-                <h3>Industrial Networks</h3>
+                <h3>
+                    Industrial Networks
+                </h3>
 
                 <p>
                     Reliable communication between controllers,
@@ -231,17 +214,18 @@
             </article>
 
 
-            <!-- 05 -->
             <article class="technology-detail-card">
 
-                <span class="service-number">05</span>
+                <span class="service-number">04</span>
 
-                <h3>Safety Systems</h3>
+                <h3>
+                    Safety Systems
+                </h3>
 
                 <p>
-                    Safety-related control functions designed to support
-                    safe interaction between people, equipment and
-                    automated processes.
+                    Safety-related control functions designed to
+                    support safe interaction between people, equipment
+                    and automated processes.
                 </p>
 
                 <ul>
@@ -256,12 +240,13 @@
             </article>
 
 
-            <!-- 06 -->
             <article class="technology-detail-card">
 
-                <span class="service-number">06</span>
+                <span class="service-number">05</span>
 
-                <h3>Drives &amp; Motion</h3>
+                <h3>
+                    Drives &amp; Motion
+                </h3>
 
                 <p>
                     Drive and motion control technologies that help
@@ -280,37 +265,13 @@
             </article>
 
 
-            <!-- 07 -->
             <article class="technology-detail-card">
 
-                <span class="service-number">07</span>
+                <span class="service-number">06</span>
 
-                <h3>Instrumentation</h3>
-
-                <p>
-                    Field instrumentation that provides the measurements
-                    and signals automation systems need to monitor and
-                    control processes.
-                </p>
-
-                <ul>
-                    <li>Process sensors</li>
-                    <li>Temperature &amp; pressure</li>
-                    <li>Flow &amp; level</li>
-                    <li>Proximity &amp; photoelectric sensors</li>
-                    <li>Actuators &amp; valves</li>
-                    <li>Signal interfaces</li>
-                </ul>
-
-            </article>
-
-
-            <!-- 08 -->
-            <article class="technology-detail-card">
-
-                <span class="service-number">08</span>
-
-                <h3>Data &amp; Diagnostics</h3>
+                <h3>
+                    Data &amp; Diagnostics
+                </h3>
 
                 <p>
                     Using operational data and system information to
@@ -329,12 +290,12 @@
 
             </article>
 
+
         </div>
 
     </div>
+
 </section>
-
-
 
 
 <!-- =====================================================
@@ -465,42 +426,33 @@
      ===================================================== -->
 
 <footer class="footer">
-
     <div class="section-container footer-grid">
-
-        <div>
-
-            <img src="assets/LogoBlue.png"
-                 alt="Propel Controls"
-                 class="footer-logo">
-
-            <p>
-                Move your automation forward
-            </p>
-
+        <div class="footer-brand">
+            <a href="index.html" aria-label="Propel Controls home">
+                <img src="assets/LogoBlue.png" alt="Propel Controls" class="footer-logo">
+            </a>
+            <p>Moving Systems Forward</p>
         </div>
 
-        <div class="footer-links">
-
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
             <a href="solutions.html">Solutions</a>
             <a href="industries.html">Industries</a>
             <a href="technology.html">Technology</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
-
-        </div>
-
+        </nav>
     </div>
 
     <div class="footer-bottom">
         © 2026 Propel Controls. All rights reserved.
     </div>
-
 </footer>
+
 
 
 <script src="script.js"></script>
 
 </body>
 </html>
-
+```

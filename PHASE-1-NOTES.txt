@@ -1,0 +1,26 @@
+PROPEL CONTROLS — PHASE 1
+Shared header and footer with consistent styling
+
+WHAT CHANGED
+- Centralised the header markup in components/header.html.
+- Centralised the footer markup in components/footer.html.
+- Applied the same header and footer to all six pages.
+- Kept the existing logo image and copied the full assets folder into this working package.
+- Added Technology to the shared navigation consistently.
+- Standardised the footer slogan to “Moving Systems Forward”, matching the main homepage/footer wording.
+- Added a Home link to the footer and a consistent copyright year at build time.
+- Added active-page indication and basic accessibility attributes to the shared navigation.
+- The Industries page now has the same footer as the other pages.
+
+SCOPE CONTROL
+- Page body content and existing imagery references are taken from the original source files.
+- No contact form, page copy, hero sections, or other Phase 2+ features were intentionally changed.
+- original-source contains untouched copies of the supplied HTML, CSS, and JavaScript files.
+- This is a local working copy. GitHub has not been changed.
+
+HOW TO PREVIEW ON WINDOWS
+1. Extract this folder if it came in a ZIP.
+2. Double-click Preview-Website.bat.
+3. It rebuilds the six HTML pages from original-source and the shared templates, then opens index.html.
+
+To make a shared header/footer change, edit components/header.html or components/footer.html and run Preview-Website.bat again.

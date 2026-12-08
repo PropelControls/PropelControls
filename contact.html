@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 
@@ -18,34 +17,35 @@
 <body>
 
 <header class="header">
-
-    <a class="brand" href="index.html">
+    <a class="brand" href="index.html" aria-label="Propel Controls home">
         <img src="assets/LogoBlue.png" alt="Propel Controls logo">
     </a>
 
-    <button class="menu" aria-label="Toggle navigation">☰</button>
+    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
+        <span aria-hidden="true">☰</span>
+    </button>
 
-    <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="solutions.html">Solutions</a>
-        <a href="industries.html">Industries</a>
-        <a href="technology.html">Technology</a>
-        <a href="about.html">About</a>
-        <a href="contact.html" class="active">Contact</a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="solutions.html" data-page="solutions.html">Solutions</a>
+        <a href="industries.html" data-page="industries.html">Industries</a>
+        <a href="technology.html" data-page="technology.html">Technology</a>
+        <a href="about.html" data-page="about.html">About</a>
+        <a href="contact.html" data-page="contact.html" class="active" aria-current="page">Contact</a>
     </nav>
-
 </header>
+
 
 
 <main>
 
 <section class="page-hero">
 
-    <img src="assets/contact.jpg"
-         alt="Industrial automation control system"
-         class="page-hero-image">
+	<img src="assets/contact.jpg"
+     alt="Industrial automation control system"
+     class="page-hero-image">
 
-    <div class="page-hero-overlay"></div>
+	<div class="page-hero-overlay"></div>
 
     <div class="section-container page-hero-content">
 
@@ -157,7 +157,7 @@
 
             <div class="contact-form">
 
-                <form action="https://formspree.io/f/xvkgzgay" method="POST">
+                <form action="#" method="post">
 
                     <div class="form-group">
 
@@ -295,8 +295,7 @@
         <p class="eyebrow">PROPEL CONTROLS</p>
 
         <h2>
-            Move your automation<br>
-            forward.
+            Moving Systems Forward
         </h2>
 
         <p>
@@ -311,38 +310,29 @@
 
 
 <footer class="footer">
-
     <div class="section-container footer-grid">
-
-        <div>
-
-            <img src="assets/LogoBlue.png"
-                 alt="Propel Controls"
-                 class="footer-logo">
-
-            <p>
-                Move your automation forward
-            </p>
-
+        <div class="footer-brand">
+            <a href="index.html" aria-label="Propel Controls home">
+                <img src="assets/LogoBlue.png" alt="Propel Controls" class="footer-logo">
+            </a>
+            <p>Moving Systems Forward</p>
         </div>
 
-        <div class="footer-links">
-
+        <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
             <a href="solutions.html">Solutions</a>
             <a href="industries.html">Industries</a>
             <a href="technology.html">Technology</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
-
-        </div>
-
+        </nav>
     </div>
 
     <div class="footer-bottom">
         © 2026 Propel Controls. All rights reserved.
     </div>
-
 </footer>
+
 
 
 <script src="script.js"></script>

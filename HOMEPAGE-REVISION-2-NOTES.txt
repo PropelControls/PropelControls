@@ -1,0 +1,11 @@
+Propel Controls — Homepage Review Revision 2
+
+Changes based on feedback:
+- Removed the number from OUR APPROACH so it reads as a clean section label.
+- Kept 02 — HOW WE WORK to preserve logical numbering for the process section and following sections.
+- Changed the Understand icon to a magnifying glass.
+- Added visible arrows between Understand, Improve, Integrate and Advance on desktop.
+- Replaced the capabilities image with a right-hand list of six service links for consistency with the technology section.
+- Restyled Let’s Talk as a hero-like navy band with an edge-to-edge relevant industrial engineering photo on the right and a subtle blend into the dark background.
+
+All changes are local to this review copy. Original-source, previous copies and GitHub are untouched.

@@ -1,0 +1,20 @@
+PROPEL CONTROLS — HOMEPAGE WIREFRAME UPDATE (LOCAL REVIEW COPY)
+
+This package contains the homepage corrections agreed during the wireframe review.
+
+Changes in this local copy:
+- Added a dedicated “02 — HOW WE WORK” label above the four process steps.
+- Replaced typographic process symbols with consistent line icons.
+- Set the capabilities eyebrow to “03 — AUTOMATION & CONTROL”.
+- Set the technology eyebrow to “04 — TECHNOLOGY & INTEGRATION”.
+- Removed the extra text and link below the automation brand image.
+- Set the industries eyebrow to “05 — INDUSTRIAL APPLICATIONS” and added line icons to each industry.
+- Set the final CTA eyebrow to “06 — LET’S TALK” and placed an existing industrial control-room image on the right.
+- Preserved the existing site assets and other pages.
+
+Review instructions:
+1. Extract this ZIP.
+2. Open Preview-Website.bat, or open index.html directly.
+3. Review the homepage first. The other pages remain as in the previous local Phase 2 copy.
+
+This is a local review copy only. It does not update GitHub or overwrite the earlier ZIP.
