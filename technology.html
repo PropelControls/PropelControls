@@ -14,11 +14,20 @@
 .technology-page .technology-hero .page-hero-content h1 { max-width:940px; font-size:clamp(36px,4.3vw,58px); line-height:1.08; margin-bottom:18px; }
 .technology-page .technology-hero .technology-hero-lead { margin:0 0 13px; max-width:760px; color:#fff; font-size:19px; line-height:1.55; }
 .technology-page .technology-hero .page-hero-content > p:not(.eyebrow) { max-width:760px; margin:0 0 13px; line-height:1.7; }
-.technology-page .technology-intro { padding:54px 0 58px; background:#fff; }
-.technology-page .technology-intro .split { align-items:start; }
-.technology-page .technology-intro .label { color:var(--blue); }
-.technology-page .technology-intro .split h2 { max-width:760px; color:var(--navy); }
-.technology-page .technology-intro .split p:not(.label) { max-width:800px; color:#496985; line-height:1.75; }
+<!-- .technology-page .technology-intro { padding:54px 0 58px; background:#fff; } -->
+<!-- .technology-page .technology-intro .eyebrow { color:var(--blue); margin:0 0 9px; } -->
+<!-- .technology-page .technology-intro .split { align-items:start; } -->
+<!-- .technology-page .technology-intro .label { color:var(--blue); } -->
+<!-- .technology-page .technology-intro .split h2 { max-width:760px; color:var(--navy); } -->
+<!-- .technology-page .technology-intro .split p:not(.label) { max-width:800px; color:#496985; line-height:1.75; } -->
+
+
+.technology-page .technology-section { padding:54px 0 60px; background:#fff; }
+.technology-page .technology-section .eyebrow { color:var(--blue); margin:0 0 9px; }
+.technology-page .technology-intro-grid { display:grid; grid-template-columns:minmax(180px,.55fr) minmax(0,1.45fr); gap:54px; align-items:start; }
+.technology-page .technology-intro-grid h2 { max-width:760px; color:var(--navy); font-size:clamp(28px,3vw,38px); line-height:1.18; margin:0 0 16px; }
+.technology-page .technology-intro-grid p:not(.eyebrow) { max-width:820px; color:#496985; font-size:15px; line-height:1.75; margin:0 0 12px; }
+
 .technology-page .technology-areas { background:#fff; color:var(--navy); padding:54px 0 62px; }
 .technology-page .technology-areas-heading { max-width:820px; margin:0 0 30px; }
 .technology-page .technology-areas-heading .eyebrow { color:var(--blue); margin:0 0 8px; }
@@ -95,18 +104,19 @@
     </div>
 </section>
 
-<section class="technology-intro">
-    <div class="section-container">
-        <div class="split">
-            <p class="eyebrow">OUR TECHNOLOGY</p>
-            <div>
-                <h2>Different Technologies. One Integrated System.</h2>
-                <p>Modern industrial automation relies on multiple technologies working together, from electrical hardware and controllers to industrial networks, drives, safety systems, visualisation, and operational data.</p>
-                <p>We take a system-level approach, understanding how these technologies interact to support reliable operation, effective integration, and future system improvements.</p>
-            </div>
+
+    <!-- 02 | OUR TECHNOLOGY-->
+<section class="technology-section">
+    <div class="section-container technology-intro-grid">
+        <div><p class="eyebrow">OUR TECHNOLOGY</p></div>
+        <div>
+            <h2>Different Technologies. One Integrated System.</h2>
+            <p>Modern industrial automation relies on multiple technologies working together, from electrical hardware and controllers to industrial networks, drives, safety systems, visualisation, and operational data.</p>
+            <p>We take a system-level approach, understanding how these technologies interact to support reliable operation, effective integration, and future system improvements.</p>
         </div>
     </div>
 </section>
+
 
 <section class="technology-areas">
     <div class="section-container">
