@@ -1,0 +1,6 @@
+REVISION 9 — OUR APPROACH ARROW ALIGNMENT + PILZ LOGO
+
+1. Re-aligned the transition arrows in Our Approach vertically with the centre of the process icons, while keeping each arrow centred in the 24px gap between adjacent steps.
+2. Replaced the Pilz logo asset with the user-provided PILZ logo image (yellow arrow and PILZ wordmark/tagline as supplied).
+3. Kept the existing 3x3 brand grid and the other eight brand logo assets unchanged.
+4. All prior website content and revisions retained.

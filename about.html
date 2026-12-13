@@ -1,248 +1,149 @@
 <!doctype html>
 <html lang="en">
-
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-
-    <meta name="description"
-        content="Learn about Propel Controls and its practical approach to industrial automation engineering, control systems, commissioning and optimisation.">
-
+    <meta name="description" content="Learn about Propel Controls, our practical engineering approach, and the principles behind our industrial automation and control services.">
     <title>About | Propel Controls</title>
-
     <link rel="icon" href="assets/favicon.svg">
     <link rel="stylesheet" href="style.css">
+    <style>
+/* About and Contact page-only styling — aligned with the approved Technology/Solutions visual system. */
+.about-page .about-hero .page-hero-content,.contact-page .contact-hero .page-hero-content { max-width:1200px; padding-top:72px; padding-bottom:72px; }
+.about-page .about-hero .page-hero-content h1,.contact-page .contact-hero .page-hero-content h1 { max-width:900px; font-size:clamp(36px,4.3vw,58px); line-height:1.08; margin:0 0 18px; }
+.about-page .about-hero .page-hero-content > p:not(.eyebrow),.contact-page .contact-hero .page-hero-content > p:not(.eyebrow) { max-width:760px; line-height:1.7; }
+.about-page .about-hero .about-hero-lead { max-width:780px; margin:0 0 14px; color:#fff; font-size:19px; line-height:1.55; }
+.about-page .about-intro,.contact-page .contact-intro { padding:54px 0 58px; background:#fff; }
+.about-page .about-intro .split,.contact-page .contact-intro .split { align-items:start; }
+.about-page .about-intro .label,.contact-page .contact-intro .label { color:var(--blue); }
+.about-page .about-intro .split h2,.contact-page .contact-intro .split h2 { max-width:760px; color:var(--navy); }
+.about-page .about-intro .split p:not(.label),.contact-page .contact-intro .split p:not(.label) { max-width:800px; color:#496985; line-height:1.75; }
+.about-page .about-approach { padding:54px 0 62px; background:#f5f8fb; }
+.about-page .about-section-heading { max-width:850px; margin-bottom:28px; }
+.about-page .about-section-heading .eyebrow { color:var(--blue); margin:0 0 8px; }
+.about-page .about-section-heading h2 { color:var(--navy); font-size:clamp(28px,3vw,36px); line-height:1.2; margin:0 0 12px; }
+.about-page .about-section-heading > p:last-child { max-width:780px; color:#496985; line-height:1.7; margin:0; }
+.about-page .about-approach-grid,.about-page .about-values-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; }
+.about-page .about-step,.about-page .about-value { min-width:0; padding:24px 22px; background:#fff; border:1px solid #e0e8ef; }
+.about-page .about-step-number { display:block; color:var(--blue); font-size:13px; font-weight:750; letter-spacing:.1em; margin-bottom:24px; }
+.about-page .about-step h3,.about-page .about-value h3 { color:var(--navy); font-size:17px; line-height:1.35; margin:0 0 9px; }
+.about-page .about-step h4 { color:#496985; font-size:13px; line-height:1.45; margin:0 0 10px; }
+.about-page .about-step p,.about-page .about-value p { color:#496985; font-size:13px; line-height:1.7; margin:0; }
+.about-page .about-values { padding:54px 0 62px; background:#fff; }
+.about-page .about-values .about-section-heading { margin-bottom:26px; }
+.about-page .about-value { background:#f5f8fb; border-color:#e5edf4; }
+.about-page .about-value h3 { color:var(--blue); font-size:13px; letter-spacing:.08em; }
+.about-page .about-final-cta,.contact-page .contact-brand-statement { padding:54px 0 60px; background:linear-gradient(135deg,#081522,#0b1d30); }
+.about-page .about-final-cta h2,.contact-page .contact-brand-statement h2 { max-width:850px; color:#fff; }
+.about-page .about-final-cta > .section-container > p:not(.eyebrow),.contact-page .contact-brand-statement > .section-container > p:not(.eyebrow) { max-width:780px; line-height:1.75; }
+.about-page .about-final-cta .btn { margin-top:18px; }
+.contact-page .contact-start { padding:54px 0 58px; background:#fff; }
+.contact-page .contact-start .section-container { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:60px; align-items:start; }
+.contact-page .contact-start-heading .eyebrow { color:var(--blue); margin:0 0 8px; }
+.contact-page .contact-start-heading h2 { color:var(--navy); max-width:460px; font-size:clamp(27px,3vw,36px); line-height:1.2; margin:0; }
+.contact-page .contact-start-copy p { color:#496985; line-height:1.75; margin:0 0 14px; }
+.contact-page .contact-form-section { padding:54px 0 62px; background:#f5f8fb; }
+.contact-page .contact-form-heading { max-width:850px; margin:0 0 28px; }
+.contact-page .contact-form-heading .eyebrow { color:var(--blue); margin:0 0 8px; }
+.contact-page .contact-form-heading h2 { color:var(--navy); font-size:clamp(28px,3vw,36px); line-height:1.2; margin:0 0 12px; }
+.contact-page .contact-form-heading > p:last-child { color:#496985; line-height:1.7; margin:0; max-width:760px; }
+.contact-page .contact-form-layout { display:grid; grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); gap:38px; align-items:start; }
+.contact-page .contact-process { padding:26px; background:#0b1d30; color:#fff; }
+.contact-page .contact-process-item { display:grid; grid-template-columns:42px minmax(0,1fr); gap:14px; padding:17px 0; border-bottom:1px solid rgba(255,255,255,.16); }
+.contact-page .contact-process-item:first-child { padding-top:0; }
+.contact-page .contact-process-item:last-child { padding-bottom:0; border:0; }
+.contact-page .contact-process-item > span { color:#8bb8e7; font-size:13px; font-weight:750; letter-spacing:.08em; }
+.contact-page .contact-process-item h3 { color:#fff; font-size:15px; margin:0 0 6px; }
+.contact-page .contact-process-item p { color:#c9d6e2; font-size:13px; line-height:1.65; margin:0; }
+.contact-page .contact-form { min-width:0; padding:28px; background:#fff; border:1px solid #e0e8ef; }
+.contact-page .contact-form form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:17px 16px; }
+.contact-page .contact-form .form-group { min-width:0; display:flex; flex-direction:column; gap:7px; }
+.contact-page .contact-form .form-group.full-width { grid-column:1/-1; }
+.contact-page .contact-form label { color:var(--navy); font-size:12px; font-weight:700; }
+.contact-page .contact-form input,.contact-page .contact-form textarea,.contact-page .contact-form select { width:100%; min-height:46px; padding:11px 12px; border:1px solid #cbd9e5; border-radius:2px; background:#fff; color:var(--navy); font:inherit; font-size:13px; }
+.contact-page .contact-form textarea { min-height:150px; resize:vertical; }
+.contact-page .contact-form input:focus,.contact-page .contact-form textarea:focus,.contact-page .contact-form select:focus { outline:2px solid rgba(42,116,181,.2); border-color:var(--blue); }
+.contact-page .contact-form button { justify-self:start; grid-column:1/-1; margin-top:2px; }
+.contact-page .contact-include { padding:54px 0 58px; background:#fff; }
+.contact-page .contact-include .split { align-items:start; }
+.contact-page .contact-include .label { color:var(--blue); }
+.contact-page .contact-include .split h2 { color:var(--navy); max-width:760px; }
+.contact-page .contact-include .split p:not(.label) { color:#496985; max-width:800px; line-height:1.75; }
+.contact-page .contact-brand-statement .brand-mantra { color:#8bb8e7; font-size:17px; font-weight:650; letter-spacing:.04em; }
+@media(max-width:900px) { .about-page .about-approach-grid,.about-page .about-values-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .contact-page .contact-start .section-container,.contact-page .contact-form-layout { gap:28px; } }
+@media(max-width:760px) { .about-page .about-hero .page-hero-content,.contact-page .contact-hero .page-hero-content { padding-top:56px; padding-bottom:56px; } .about-page .about-intro,.contact-page .contact-intro,.contact-page .contact-start,.contact-page .contact-include { padding-top:38px; padding-bottom:44px; } .about-page .about-approach,.about-page .about-values,.contact-page .contact-form-section { padding-top:40px; padding-bottom:46px; } .about-page .about-approach-grid,.about-page .about-values-grid { grid-template-columns:1fr; } .about-page .about-step { padding:21px; } .about-page .about-step-number { margin-bottom:14px; } .contact-page .contact-start .section-container,.contact-page .contact-form-layout { grid-template-columns:1fr; } .contact-page .contact-form { padding:20px; } .contact-page .contact-form form { grid-template-columns:1fr; } .contact-page .contact-form .form-group.full-width,.contact-page .contact-form button { grid-column:1; } .about-page .about-final-cta,.contact-page .contact-brand-statement { padding:42px 0 46px; } }
+</style>
 </head>
-
 <body>
-
 <header class="header">
     <a class="brand" href="index.html" aria-label="Propel Controls home">
         <img src="assets/LogoBlue.png" alt="Propel Controls logo">
     </a>
-
     <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
         <span aria-hidden="true">☰</span>
     </button>
-
     <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
         <a href="index.html" data-page="index.html">Home</a>
         <a href="solutions.html" data-page="solutions.html">Solutions</a>
         <a href="industries.html" data-page="industries.html">Industries</a>
         <a href="technology.html" data-page="technology.html">Technology</a>
         <a href="about.html" data-page="about.html" class="active" aria-current="page">About</a>
-        <a href="contact.html" data-page="contact.html">Contact</a>
+        <a href="contact.html" data-page="contact.html" >Contact</a>
     </nav>
 </header>
+<main class="about-page">
 
-
-
-<main>
-
-<section class="page-hero">
-
-	<img src="assets/about.jpg"
-     alt="Industrial automation control system"
-     class="page-hero-image">
-
-	<div class="page-hero-overlay"></div>
-
+<section class="page-hero about-hero">
+    <img src="assets/about.jpg" alt="Industrial automation control system" class="page-hero-image">
+    <div class="page-hero-overlay"></div>
     <div class="section-container page-hero-content">
-
         <p class="eyebrow">ABOUT PROPEL CONTROLS</p>
-
-        <h1>
-            Moving Systems <br>
-            <span>Forward</span>
-        </h1>
-
-        <p>
-            Practical automation engineering built around
-            understanding systems and improving how they work.
-        </p>
-
+        <h1>Moving Systems<br><span>Forward.</span></h1>
+        <p class="about-hero-lead"><strong>Practical automation engineering for new projects, existing systems, and long-term industrial performance.</strong></p>
+        <p>Based in Melbourne, Propel Controls provides industrial automation and control engineering services to Australian manufacturers, OEMs, and industrial businesses.</p>
+        <p>We focus on developing reliable control systems, integrating technologies, and delivering practical engineering solutions that support efficient operation and long-term maintainability.</p>
     </div>
-
 </section>
-
-
-<section class="section">
-
-    <div class="section-container">
-
-        <div class="split">
-
-            <p class="label">WHO WE ARE</p>
-
-            <div>
-
-                <h2>
-                    Engineering focused on control,
-                    reliability and improvement.
-                </h2>
-
-                <p>
-                    Propel Controls is an industrial automation engineering
-                    business focused on control systems, PLCs, system
-                    integration, commissioning, troubleshooting and optimisation.
-                </p>
-
-                <p>
-                    The approach is simple: understand the system first,
-                    identify the real problem, and develop practical
-                    engineering solutions.
-                </p>
-
-            </div>
-
+<section class="about-intro">
+    <div class="section-container"><div class="split">
+        <p class="eyebrow">WHO WE ARE</p><div>
+            <h2>Engineering Built Around Your Requirements.</h2>
+            <p>Propel Controls is an industrial automation and control engineering business supporting new automation projects, existing plant improvements, and ongoing technical requirements.</p>
+            <p>We believe effective automation starts with understanding the application, defining clear requirements, and developing solutions that work reliably in real operating environments.</p>
+            <p>Our focus is on practical engineering, clear communication, and building long-term client relationships through dependable technical support.</p>
         </div>
-
-    </div>
-
+    </div></div>
 </section>
-
-
-<section class="dark section">
-
+<section class="about-approach">
     <div class="section-container">
-
-        <div class="section-head">
-
-            <div>
-
-                <p class="eyebrow">OUR APPROACH</p>
-
-                <h2>
-                    Engineering should be<br>
-                    practical.
-                </h2>
-
-            </div>
-
+        <div class="about-section-heading"><p class="eyebrow">OUR APPROACH</p><h2>Understand. Improve. Integrate. Advance.</h2><p>Every automation project has unique requirements and challenges. We take a practical, structured approach to developing solutions that meet operational needs and support long-term system performance.</p></div>
+        <div class="about-approach-grid">
+            <article class="about-step"><span class="about-step-number">01</span><h3>UNDERSTAND</h3><h4>Start With the Requirements</h4><p>Understand the application, operational objectives, equipment, and technical requirements before developing a solution.</p></article>
+            <article class="about-step"><span class="about-step-number">02</span><h3>IMPROVE</h3><h4>Engineer for Performance</h4><p>Develop practical control solutions focused on functionality, reliability, efficiency, and maintainability.</p></article>
+            <article class="about-step"><span class="about-step-number">03</span><h3>INTEGRATE</h3><h4>Connect Systems &amp; Technologies</h4><p>Bring together electrical hardware, control software, industrial devices, and communication technologies into reliable, coordinated systems.</p></article>
+            <article class="about-step"><span class="about-step-number">04</span><h3>ADVANCE</h3><h4>Support Long-Term Progress</h4><p>Deliver maintainable solutions that support future modifications, technology upgrades, and continued operational improvement.</p></article>
         </div>
-
-
-        <div class="matters-grid">
-
-            <article class="matter-card">
-
-                <div class="matter-number">01</div>
-
-                <h3>Understand</h3>
-
-                <p>
-                    Start with the process, the equipment,
-                    the controls and the way the system operates.
-                </p>
-
-            </article>
-
-
-            <article class="matter-card">
-
-                <div class="matter-number">02</div>
-
-                <h3>Improve</h3>
-
-                <p>
-                    Look for practical opportunities to improve
-                    performance, reliability and maintainability.
-                </p>
-
-            </article>
-
-
-            <article class="matter-card">
-
-                <div class="matter-number">03</div>
-
-                <h3>Integrate</h3>
-
-                <p>
-                    Make new and existing technologies work
-                    together as part of the complete system.
-                </p>
-
-            </article>
-
-
-            <article class="matter-card">
-
-                <div class="matter-number">04</div>
-
-                <h3>Advance</h3>
-
-                <p>
-                    Create a foundation for future improvements,
-                    better visibility and connected automation.
-                </p>
-
-            </article>
-
-        </div>
-
     </div>
-
 </section>
-
-
-<section class="section">
-
+<section class="about-values">
     <div class="section-container">
-
-        <div class="split">
-
-            <p class="label">WHAT MATTERS</p>
-
-            <div>
-
-                <h2>
-                    Precision. Safety. Productivity.
-                    Intelligence.
-                </h2>
-
-                <p>
-                    These principles shape how we think about automation.
-                    Control should be precise, operation should be safe,
-                    systems should support productivity and data should
-                    provide useful information.
-                </p>
-
-            </div>
-
+        <div class="about-section-heading"><p class="eyebrow">WHAT MATTERS</p><h2>Practical Engineering. Lasting Value.</h2><p>Good automation engineering is about more than making equipment work. It should deliver reliable operation, support safe working environments, simplify maintenance, and provide lasting value.</p></div>
+        <div class="about-values-grid">
+            <article class="about-value"><h3>RELIABILITY</h3><p>Develop control systems that support consistent operation and minimise avoidable disruptions.</p></article>
+            <article class="about-value"><h3>SAFETY</h3><p>Consider safety requirements throughout control system design, integration, testing, and commissioning.</p></article>
+            <article class="about-value"><h3>MAINTAINABILITY</h3><p>Deliver structured control applications and clear documentation that support troubleshooting, maintenance, and future modifications.</p></article>
+            <article class="about-value"><h3>PARTNERSHIP</h3><p>Build long-term client relationships through practical advice, clear communication, and dependable engineering support.</p></article>
         </div>
-
     </div>
-
 </section>
-
-
-<section class="final-cta">
-
-    <div class="section-container">
-
-        <p class="eyebrow">LET'S TALK</p>
-
-        <h2>
-            Have an automation<br>
-            challenge?
-        </h2>
-
-        <p>
-            Let's understand the system and see where it can move forward.
-        </p>
-
-        <a class="btn primary" href="contact.html">
-            Contact Propel Controls →
-        </a>
-
-    </div>
-
-</section>
+<section class="final-cta about-final-cta"><div class="section-container">
+    <p class="eyebrow">LET'S TALK</p><h2>Let's Move Your Project Forward.</h2>
+    <p>Whether you're developing new machinery, upgrading an existing control system, or looking for long-term automation engineering support, Propel Controls can help.</p>
+    <p>Tell us about your project, equipment, or technical challenge.</p>
+    <a class="btn primary" href="contact.html">Contact Propel Controls →</a>
+</div></section>
 
 </main>
-
-
 <footer class="footer">
     <div class="section-container footer-grid">
         <div class="footer-brand">
@@ -251,25 +152,13 @@
             </a>
             <p>Moving Systems Forward</p>
         </div>
-
         <nav class="footer-links" aria-label="Footer navigation">
-            <a href="index.html">Home</a>
-            <a href="solutions.html">Solutions</a>
-            <a href="industries.html">Industries</a>
-            <a href="technology.html">Technology</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
+            <a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="industries.html">Industries</a>
+            <a href="technology.html">Technology</a><a href="about.html">About</a><a href="contact.html">Contact</a>
         </nav>
     </div>
-
-    <div class="footer-bottom">
-        © 2026 Propel Controls. All rights reserved.
-    </div>
+    <div class="footer-bottom">© 2026 Propel Controls. All rights reserved.</div>
 </footer>
-
-
-
 <script src="script.js"></script>
-
 </body>
 </html>

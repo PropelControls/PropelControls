@@ -1,608 +1,144 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-
 <head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="Propel Controls delivers industrial automation and control engineering solutions for Australian manufacturers and OEMs, from electrical design and PLC development to commissioning and support." name="description"/>
+<title>Solutions | Propel Controls</title>
+<link href="assets/favicon.svg" rel="icon"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
+/* VISUAL PREVIEW — Solutions page aligned with the Homepage design system */
+.solutions-what-we-do { background:#fff; color:var(--navy); }
+.solutions-what-we-do .label { color:var(--blue); }
+.solutions-what-we-do .split h2 { color:var(--navy); }
+.solutions-what-we-do .split p:not(.label) { color:#496985; }
+.solutions-list-section { background:#fff; color:var(--navy); padding:54px 0 62px; }
+.solutions-list-heading { max-width:780px; margin:0 0 30px; }
+.solutions-list-heading .eyebrow { color:var(--blue); margin:0 0 8px; }
+.solutions-list-heading h2 { color:var(--navy); font-size:clamp(28px,3vw,36px); line-height:1.2; margin:0 0 12px; }
+.solutions-list-heading > p:last-child { max-width:720px; color:#496985; margin:0; line-height:1.65; }
+.solutions-list-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:42px; border-top:1px solid #d5e1ec; }
+.solution-item { min-width:0; border-bottom:1px solid #d5e1ec; color:var(--navy); }
+.solution-item summary { min-height:122px; display:grid; grid-template-columns:42px minmax(0,1fr) 20px; align-items:center; gap:16px; padding:18px 4px; list-style:none; cursor:pointer; }
+.solution-item summary::-webkit-details-marker { display:none; }
+.solution-icon { width:42px; height:42px; display:flex; align-items:center; justify-content:center; color:var(--blue); }
+.solution-icon svg { width:38px; height:38px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.solution-summary-copy { display:flex; min-width:0; flex-direction:column; gap:4px; }
+.solution-kicker { color:var(--blue); font-size:10px; line-height:1.4; font-weight:700; letter-spacing:.12em; }
+.solution-kicker span { color:#8299ae; }
+.solution-summary-copy strong { color:var(--navy); font-size:16px; line-height:1.35; font-weight:700; }
+.solution-summary-copy small { color:#58738d; font-size:12px; line-height:1.5; }
+.solution-toggle { width:20px; height:20px; position:relative; border:1px solid #c8d7e5; border-radius:50%; }
+.solution-toggle::before,.solution-toggle::after { content:""; position:absolute; left:5px; right:5px; top:9px; height:1.5px; background:var(--blue); }
+.solution-toggle::after { transform:rotate(90deg); transition:transform .2s ease; }
+.solution-item[open] .solution-toggle::after { transform:rotate(0); }
+.solution-item[open] summary { padding-bottom:12px; }
+.solution-item[open] .solution-summary-copy strong { color:var(--blue); }
+.solution-detail { margin:0 0 22px 64px; padding:0 26px 0 0; animation:solutionReveal .18s ease-out; }
+.solution-detail > p { margin:0 0 14px; color:#496985; font-size:13px; line-height:1.7; }
+.solution-detail > p strong { color:var(--navy); }
+.solution-deliverables { padding-top:12px; border-top:1px solid #e1eaf2; }
+.solution-deliverables > strong { display:block; color:var(--navy); font-size:12px; margin-bottom:6px; }
+.solution-deliverables ul { display:block; margin:0; padding:0 0 0 18px; list-style:disc outside; color:#496985; font-size:13px; line-height:1.65; }
+.solution-deliverables li { display:list-item; margin:5px 0; padding-left:2px; }
 
-    <meta charset="utf-8">
-
-    <meta name="viewport"
-          content="width=device-width,initial-scale=1">
-
-    <meta name="description"
-          content="Propel Controls automation engineering solutions including PLC programming, system integration, commissioning, troubleshooting, optimisation, automation upgrades and team training.">
-
-    <title>Solutions | Propel Controls</title>
-
-    <link rel="icon" href="assets/favicon.svg">
-
-    <link rel="stylesheet" href="style.css">
-
-</head>
-
-
+.solution-list-note { color:#71879b; font-size:12px; margin:22px 0 0; }
+@keyframes solutionReveal { from {opacity:.4; transform:translateY(-3px)} to {opacity:1; transform:translateY(0)} }
+@media(max-width:900px) { .solutions-list-grid { column-gap:24px; } .solution-item summary { grid-template-columns:42px minmax(0,1fr) 20px; gap:12px; } .solution-detail { margin-left:54px; } }
+@media(max-width:640px) { .solutions-list-section { padding:38px 0 44px; } .solutions-list-grid { grid-template-columns:1fr; } .solution-item summary { min-height:108px; } .solution-detail { margin-left:54px; padding-right:6px; } }
+</style></head>
 <body>
-
-
 <header class="header">
-    <a class="brand" href="index.html" aria-label="Propel Controls home">
-        <img src="assets/LogoBlue.png" alt="Propel Controls logo">
-    </a>
-
-    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
-        <span aria-hidden="true">☰</span>
-    </button>
-
-    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
-        <a href="index.html" data-page="index.html">Home</a>
-        <a href="solutions.html" data-page="solutions.html" class="active" aria-current="page">Solutions</a>
-        <a href="industries.html" data-page="industries.html">Industries</a>
-        <a href="technology.html" data-page="technology.html">Technology</a>
-        <a href="about.html" data-page="about.html">About</a>
-        <a href="contact.html" data-page="contact.html">Contact</a>
-    </nav>
+<a aria-label="Propel Controls home" class="brand" href="index.html"><img alt="Propel Controls logo" src="assets/LogoBlue.png"/></a>
+<button aria-controls="main-navigation" aria-expanded="false" aria-label="Open navigation menu" class="menu" type="button"><span aria-hidden="true">☰</span></button>
+<nav aria-label="Main navigation" class="main-nav" id="main-navigation">
+<a data-page="index.html" href="index.html">Home</a>
+<a aria-current="page" class="active" data-page="solutions.html" href="solutions.html">Solutions</a>
+<a data-page="industries.html" href="industries.html">Industries</a>
+<a data-page="technology.html" href="technology.html">Technology</a>
+<a data-page="about.html" href="about.html">About</a>
+<a data-page="contact.html" href="contact.html">Contact</a>
+</nav>
 </header>
-
-
-
-
 <main>
-
-
-<!-- =====================================================
-     HERO
-     ===================================================== -->
-
-<section class="page-hero">
-
-<img src="assets/solutions-engineer.jpg"
-     alt="Automation engineer commissioning an industrial control panel"
-     class="page-hero-image">
-
+<section class="page-hero solutions-hero">
+<img alt="Automation engineer working with an industrial control panel" class="page-hero-image" src="assets/solutions-engineer.jpg"/>
 <div class="page-hero-overlay"></div>
-
 <div class="section-container page-hero-content">
-
-    <p class="eyebrow">
-        SOLUTIONS
-    </p>
-
-    <h1>
-        Practical automation<br>
-        <span>solutions.</span>
-    </h1>
-
-    <p>
-        Engineering that starts with the system you have —
-        understanding existing automation, improving performance,
-        integrating new technology and moving your automation forward.
-    </p>
-
+<p class="eyebrow">SOLUTIONS</p>
+<h1>Industrial Automation &amp;<br/><span>Control Engineering Solutions</span></h1>
+<p class="solutions-hero-lead"><strong>Practical automation solutions for new projects and existing industrial systems.</strong></p>
+<p>Propel Controls delivers electrical design, control panel manufacturing, PLC programming, HMI and SCADA development, system integration, and automation upgrades for Australian manufacturers and OEMs.</p>
+<p>From new machinery automation to existing plant modernisation, we focus on reliable, maintainable engineering solutions tailored to your operational requirements.</p>
+<a class="btn primary" href="contact.html">Discuss your project &rarr;</a>
 </div>
-
-
 </section>
-
-
-
-
-<!-- =====================================================
-     WHAT WE DO
-     ===================================================== -->
-
-<section class="section">
-
-
-    <div class="section-container">
-
-
-        <div class="split">
-
-
-            <p class="label">
-                WHAT WE DO
-            </p>
-
-
-            <div>
-
-
-                <h2>
-                    Engineering that starts with
-                    the system you have.
-                </h2>
-
-
-                <p>
-
-                    Automation systems often evolve over time.
-                    New equipment, modifications and operational
-                    requirements can create complexity across
-                    controls, networks, safety and data.
-
-                </p>
-
-
-                <p>
-
-                    We work with existing systems to understand
-                    how they operate, identify practical improvements
-                    and help introduce new technology where it adds value.
-
-                </p>
-
-
-            </div>
-
-
-        </div>
-
-
-    </div>
-
-
+<section class="section solutions-engineering-capabilities">
+<div class="section-container">
+<div class="solutions-engineering-heading">
+<p class="eyebrow">OUR ENGINEERING CAPABILITIES</p>
+<h2>Core Expertise Across Industrial Control Systems</h2>
+<p>We deliver integrated engineering across six core disciplines, supporting both new machinery builds and existing plant upgrades.</p>
+</div>
+<div class="solutions-engineering-grid">
+<article class="solutions-engineering-card">
+<span class="solutions-engineering-number">01</span>
+<h3>Electrical Design &amp; Panel Build</h3>
+<p>Electrical schematics, control panel design and manufacturing, I/O engineering and electrical documentation, aligned with applicable Australian Standards.</p>
+</article>
+<article class="solutions-engineering-card">
+<span class="solutions-engineering-number">02</span>
+<h3>PLC &amp; Control Systems</h3>
+<p>Structured PLC programming, machine sequencing, process automation, data acquisition, batch control and system integration.</p>
+</article>
+<article class="solutions-engineering-card">
+<span class="solutions-engineering-number">03</span>
+<h3>HMI &amp; SCADA</h3>
+<p>Operator interfaces, process visualisation, alarm management, trends, data acquisition and production reporting.</p>
+</article>
+<article class="solutions-engineering-card">
+<span class="solutions-engineering-number">04</span>
+<h3>Drives &amp; Motion Control</h3>
+<p>Variable speed drive selection and integration, servo systems, precision motion control, positioning and motion applications.</p>
+</article>
+<article class="solutions-engineering-card">
+<span class="solutions-engineering-number">05</span>
+<h3>Industrial Networks</h3>
+<p>PROFINET, EtherNet/IP, PROFIBUS, industrial Ethernet, fieldbus communication and third-party device integration.</p>
+</article>
+<article class="solutions-engineering-card">
+<span class="solutions-engineering-number">06</span>
+<h3>Machine Safety</h3>
+<p>Safety PLCs, safety-related control functions, machine interlocks, safety device integration and functional verification.</p>
+</article>
+</div>
+</div>
 </section>
-
-
-
-<!-- =====================================================
-     OUR SOLUTIONS
-     ===================================================== -->
-
-<section class="dark section">
-
-
-    <div class="section-container">
-
-
-        <div class="section-head">
-
-
-            <div>
-
-
-                <p class="eyebrow">
-                    OUR SOLUTIONS
-                </p>
-
-
-                <h2>
-
-                    Eight areas of<br>
-                    automation engineering.
-
-                </h2>
-
-
-            </div>
-
-
-        </div>
-
-
-
-        <div class="service-grid">
-
-
-            <!-- 01 -->
-
-            <article class="service-card"
-                     id="understand">
-
-                <span class="service-number">
-                    01
-                </span>
-
-                <span class="service-word">
-                    UNDERSTAND
-                </span>
-
-                <h3>
-                    System Familiarisation
-                </h3>
-
-                <p>
-
-                    Understand the existing control architecture,
-                    equipment, sequence and operational behaviour.
-
-                </p>
-
-                <p>
-
-                    Useful when taking over an existing system,
-                    supporting a project or preparing for future changes.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- 02 -->
-
-            <article class="service-card"
-                     id="modernise">
-
-                <span class="service-number">
-                    02
-                </span>
-
-                <span class="service-word">
-                    MODERNISE
-                </span>
-
-                <h3>
-                    Automation Upgrades
-                </h3>
-
-                <p>
-
-                    Improve existing automation through targeted
-                    hardware, software and control system upgrades.
-
-                </p>
-
-                <p>
-
-                    The focus is on practical improvements while
-                    considering existing equipment and infrastructure.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- 03 -->
-
-            <article class="service-card"
-                     id="control">
-
-                <span class="service-number">
-                    03
-                </span>
-
-                <span class="service-word">
-                    CONTROL
-                </span>
-
-                <h3>
-                    PLC &amp; Control Engineering
-                </h3>
-
-                <p>
-
-                    PLC programming, modifications, sequencing,
-                    diagnostics and control logic development.
-
-                </p>
-
-                <p>
-
-                    From individual machines to larger interconnected
-                    automation systems.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- 04 -->
-
-            <article class="service-card"
-                     id="integrate">
-
-                <span class="service-number">
-                    04
-                </span>
-
-                <span class="service-word">
-                    INTEGRATE
-                </span>
-
-                <h3>
-                    Automation &amp; Safety Integration
-                </h3>
-
-                <p>
-
-                    Connect control systems, equipment, safety devices
-                    and industrial networks into a coordinated system.
-
-                </p>
-
-                <p>
-
-                    Integration work considers both control functionality
-                    and the surrounding system interfaces.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- 05 -->
-
-            <article class="service-card"
-                     id="visualise">
-
-                <span class="service-number">
-                    05
-                </span>
-
-                <span class="service-word">
-                    VISUALISE
-                </span>
-
-                <h3>
-                    HMI, SCADA &amp; Data
-                </h3>
-
-                <p>
-
-                    Improve visibility of automation systems through
-                    operator interfaces, alarms, monitoring and data.
-
-                </p>
-
-                <p>
-
-                    Turn system information into useful operational insight.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- 06 -->
-
-            <article class="service-card"
-                     id="commission">
-
-                <span class="service-number">
-                    06
-                </span>
-
-                <span class="service-word">
-                    COMMISSION
-                </span>
-
-                <h3>
-                    Commissioning &amp; Testing
-                </h3>
-
-                <p>
-
-                    Support the transition from engineering and software
-                    into tested and operational automation systems.
-
-                </p>
-
-                <p>
-
-                    Includes testing, diagnostics, fault finding and
-                    system verification.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- 07 -->
-
-            <article class="service-card"
-                     id="optimise">
-
-                <span class="service-number">
-                    07
-                </span>
-
-                <span class="service-word">
-                    OPTIMISE
-                </span>
-
-                <h3>
-                    Troubleshooting &amp; Optimisation
-                </h3>
-
-                <p>
-
-                    Investigate automation problems and identify practical
-                    opportunities to improve system performance.
-
-                </p>
-
-                <p>
-
-                    Use system behaviour and available data to help identify
-                    recurring issues, inefficiencies and improvement opportunities.
-
-                </p>
-
-            </article>
-
-
-
-            <!-- 08 -->
-
-            <article class="service-card"
-                     id="train">
-
-                <span class="service-number">
-                    08
-                </span>
-
-                <span class="service-word">
-                    TRAIN
-                </span>
-
-                <h3>
-                    Train Your Team
-                </h3>
-
-                <p>
-
-                    Build your team's understanding and confidence in
-                    operating, maintaining and supporting automation systems.
-
-                </p>
-
-                <p>
-
-                    Practical training focused on the actual system,
-                    technology and requirements of your operation.
-
-                </p>
-
-            </article>
-
-
-        </div>
-
-
-    </div>
-
-
+<section class="section solutions-list-section" id="solutions-list"><div class="section-container"><div class="solutions-list-heading">
+<p class="eyebrow">OUR SOLUTIONS</p>
+<h2>Practical Engineering Solutions for Industrial Automation</h2>
+<p>End-to-end engineering services for new installations, existing equipment improvements, system upgrades, and ongoing operational support.</p>
+</div><div class="solutions-list-grid"><details class="solution-item" id="solution-01"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><circle cx="20" cy="20" r="12"></circle><path d="m29 29 8 8M15 20h10M20 15v10"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">ASSESS &amp; PLAN</span><strong>Automation System Audits &amp; Project Scoping</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>Define technical requirements for new automation projects or assess existing control systems to identify risks, limitations, and improvement opportunities.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>System audits and technical assessments</li><li>Functional Design Specifications (FDS)</li><li>Control architecture and implementation plans</li></ul></div></div></details><details class="solution-item" id="solution-02"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><rect height="30" rx="3" width="30" x="5" y="5"></rect><path d="M11 12h18M11 19h8M11 26h18M25 17l5 2-5 2"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">DESIGN &amp; BUILD</span><strong>Electrical Engineering &amp; Control Panel Manufacturing</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>Design, engineer, and manufacture custom industrial control panels for new machinery, greenfield installations, and existing equipment modifications&mdash;built and tested in strict accordance with <strong>AS/NZS 3000 (Wiring Rules)</strong>.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>CAD electrical schematics and control panel layouts</li><li>Custom-built, wired, and workshop-tested control panels</li><li>PLC I/O lists, terminal schedules, and "As-Built" documentation</li></ul></div></div></details><details class="solution-item" id="solution-03"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><rect height="28" rx="3" width="32" x="4" y="6"></rect><path d="M11 14h6v6h-6zM22 14h7M22 20h7M11 27h18"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">DEVELOP &amp; AUTOMATE</span><strong>PLC Programming &amp; Control System Development</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>Develop and modify structured PLC applications for machine control, process automation, production lines, and industrial equipment.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>Commented PLC software and machine sequencing</li><li>Process control, interlocks, and fault handling</li><li>Software testing and offline application backups</li></ul></div></div></details><details class="solution-item" id="solution-04"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><rect height="25" rx="2" width="32" x="4" y="5"></rect><path d="M15 36h10M20 30v6M10 23l7-7 6 4 8-9M26 11h5v5"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">VISUALISE &amp; MONITOR</span><strong>HMI &amp; SCADA Development</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>Develop intuitive operator interfaces and supervisory control applications that improve equipment visibility, monitoring, and day-to-day operation.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>HMI and SCADA application development</li><li>Alarm, trend, and diagnostic displays</li><li>Data logging, reporting, and remote access configuration</li></ul></div></div></details><details class="solution-item" id="solution-05"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><circle cx="20" cy="20" r="5"></circle><rect height="9" rx="1" width="9" x="4" y="4"></rect><rect height="9" rx="1" width="9" x="27" y="4"></rect><rect height="9" rx="1" width="9" x="4" y="27"></rect><rect height="9" rx="1" width="9" x="27" y="27"></rect><path d="M13 9h7v6M27 9h-7v6M13 31h7v-6M27 31h-7v-6"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">CONNECT &amp; INTEGRATE</span><strong>Industrial Networks &amp; System Integration</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>Integrate PLCs, variable speed drives, field devices, and third-party equipment to support reliable communication between industrial control systems.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>Industrial network and device configuration</li><li>PLC and equipment communication integration</li><li>Interface testing and network diagnostics</li></ul></div></div></details><details class="solution-item" id="solution-06"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><path d="M20 3 34 9v10c0 9-6 15-14 19C12 34 6 28 6 19V9z"></path><path d="m13 20 5 5 10-11"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">PROTECT &amp; VERIFY</span><strong>Machine Safety &amp; Control System Integration</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>Develop and integrate safety-related control functions for new machinery and existing automation systems aligned with <strong>AS/NZS 4024 (Safety of Machinery)</strong> requirements.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>Safety PLC programming and configuration</li><li>Safety interlock and device integration</li><li>Safety function testing and verification records</li></ul></div></div></details><details class="solution-item" id="solution-07"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><path d="M31 12a14 14 0 0 0-23 5M8 17V9m0 8h8M9 28a14 14 0 0 0 23-5m0 0v8m0-8h-8"></path><path d="M20 12v9l6 3"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">MODERNISE &amp; IMPROVE</span><strong>Legacy Control System Upgrades &amp; Optimisation</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>Upgrade obsolete control equipment and improve existing automation systems during planned shutdowns while minimising unnecessary replacement and production disruption.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>PLC, HMI, and VFD upgrades</li><li>Software migration and I/O verification</li><li>Control system troubleshooting and cycle-time optimisation</li></ul></div></div></details><details class="solution-item" id="solution-08"><summary><span aria-hidden="true" class="solution-icon"><svg viewbox="0 0 40 40"><circle cx="20" cy="20" r="13"></circle><path d="M20 11v9l7 4M20 2v4M20 34v4M2 20h4M34 20h4"></path></svg></span><span class="solution-summary-copy"><span class="solution-kicker">COMMISSION &amp; SUPPORT</span><strong>Automation Commissioning &amp; Long-Term Engineering Support</strong></span><span aria-hidden="true" class="solution-toggle"></span></summary><div class="solution-detail"><p>From initial commissioning to ongoing plant operation, we provide practical engineering support to keep automation systems reliable, maintainable, and ready for future improvements. We build long-term client partnerships through responsive technical assistance, remote diagnostics, and continuous system improvement.</p><div class="solution-deliverables"><strong>Typical Deliverables:</strong><ul><li>Testing &amp; commissioning (FAT/SAT), documentation, and team handover</li><li>Automation fault finding, troubleshooting, software updates, and backups</li><li>Long-term technical support and continuous system improvements</li></ul></div></div></details></div></div></section>
+<section class="final-cta solutions-final-cta">
+<div class="section-container">
+<p class="eyebrow">LET'S WORK TOGETHER</p>
+<h2>Have an Automation Project or Control System Challenge?</h2>
+<p>Whether you're developing new machinery, building a custom control panel, upgrading an existing system, or improving long-term equipment reliability, Propel Controls can help.</p>
+<p>Let's discuss your requirements and develop a practical engineering solution.</p>
+<a class="btn primary" href="contact.html">Discuss your project &rarr;</a>
+<p class="solutions-contact-line"><strong>Based in Melbourne &mdash; Supporting Australian Manufacturers &amp; OEMs</strong><br/><strong>Phone:</strong> +61 430 093 954 &nbsp;|&nbsp; <strong>Email:</strong> <a href="mailto:hello@propelcontrols.com.au">hello@propelcontrols.com.au</a></p>
+</div>
 </section>
-
-
-
-<!-- =====================================================
-     OUR APPROACH
-     ===================================================== -->
-
-<section class="how-we-work">
-
-
-    <div class="section-container">
-
-
-        <div class="section-label">
-            OUR APPROACH
-        </div>
-
-
-        <div class="how-work-header">
-
-
-            <h2>
-
-                Understand. Improve. Integrate.
-
-                <span>
-                    Advance.
-                </span>
-
-            </h2>
-
-
-            <p>
-
-                Every system is different.
-                Our approach is to understand the application first,
-                then develop practical engineering solutions around
-                the actual requirements.
-
-            </p>
-
-
-        </div>
-
-
-    </div>
-
-
-</section>
-
-
-
-<!-- =====================================================
-     FINAL CTA
-     ===================================================== -->
-
-<section class="final-cta">
-
-
-    <div class="section-container">
-
-
-        <p class="eyebrow">
-            HAVE A PROJECT?
-        </p>
-
-
-        <h2>
-
-            Let's discuss<br>
-            your system.
-
-        </h2>
-
-
-        <p>
-
-            Tell us what you're working with
-            and what you'd like to improve.
-
-        </p>
-
-
-        <a class="btn primary"
-           href="contact.html">
-
-            Discuss your system →
-
-        </a>
-
-
-    </div>
-
-
-</section>
-
-
 </main>
-
-
-
-<!-- =====================================================
-     FOOTER
-     ===================================================== -->
-
 <footer class="footer">
-    <div class="section-container footer-grid">
-        <div class="footer-brand">
-            <a href="index.html" aria-label="Propel Controls home">
-                <img src="assets/LogoBlue.png" alt="Propel Controls" class="footer-logo">
-            </a>
-            <p>Moving Systems Forward</p>
-        </div>
-
-        <nav class="footer-links" aria-label="Footer navigation">
-            <a href="index.html">Home</a>
-            <a href="solutions.html">Solutions</a>
-            <a href="industries.html">Industries</a>
-            <a href="technology.html">Technology</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
-        </nav>
-    </div>
-
-    <div class="footer-bottom">
-        © 2026 Propel Controls. All rights reserved.
-    </div>
+<div class="section-container footer-grid">
+<div class="footer-brand"><a aria-label="Propel Controls home" href="index.html"><img alt="Propel Controls" class="footer-logo" src="assets/LogoBlue.png"/></a><p>Moving Systems Forward</p></div>
+<nav aria-label="Footer navigation" class="footer-links"><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="industries.html">Industries</a><a href="technology.html">Technology</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</div>
+<div class="footer-bottom">&copy; 2026 Propel Controls. All rights reserved.</div>
 </footer>
-
-
-
-
 <script src="script.js"></script>
-
-
 </body>
-
 </html>

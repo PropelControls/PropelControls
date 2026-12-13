@@ -1,0 +1,9 @@
+REVISION 11 — SOLUTIONS PAGE CONTENT + REMOVE PROCESS ARROWS
+
+- Updated solutions.html with the approved Solutions page content supplied by the user.
+- Section 02 uses the approved shorter wording: “Engineering Support Across the Project Lifecycle”.
+- Preserved the original wording and all three Typical Deliverables under each of the eight solution categories.
+- Added a five-discipline capabilities section and final contact CTA using the supplied content.
+- Removed the transition arrows from the homepage Our Approach process; all four icons, titles and descriptions remain.
+- Kept existing site assets, navigation, footer and other pages from Revision 10 unchanged.
+- Revision 10 source archive remains untouched.

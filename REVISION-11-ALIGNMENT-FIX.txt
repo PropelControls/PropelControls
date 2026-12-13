@@ -1,0 +1,8 @@
+REVISION 11 — PROCESS ALIGNMENT CORRECTION
+
+Corrected the Our Approach process layout after removing transition arrows.
+- Desktop: four evenly spaced process cards in equal-width columns.
+- Tablet and mobile: two-column layout with consistent row and column spacing.
+- Removed obsolete arrow-column grid spacing from Revision 10.
+- Preserved the four process icons, headings and descriptions.
+- No other page content or assets changed as part of this correction.

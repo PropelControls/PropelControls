@@ -1,0 +1,6 @@
+REVISION 13 — SOLUTIONS COLLAPSED BY DEFAULT
+
+- Restored the two-column expandable Solutions layout from the Solutions Visual Preview.
+- All eight solution items are collapsed on initial page load and expand when clicked.
+- Preserved the current Revision 12 solution headings, descriptions, and Typical Deliverables.
+- No changes to other pages, assets, header/footer, or the Engineering Capabilities section.

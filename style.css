@@ -2697,7 +2697,7 @@ p {
 /* REVISION 8 — continuous section numbering, centred process arrows, 3×3 brand logo grid */
 .home-final-process { gap: 24px; }
 .home-final-process article:not(:last-child)::after {
-    top: 8px;
+    top: 0;
     right: -24px;
     width: 24px;
     display: flex;
@@ -2705,6 +2705,8 @@ p {
     justify-content: center;
     height: 40px;
     line-height: 1;
+    margin: 0;
+    transform: none;
 }
 .home-final-brands.home-final-brand-grid {
     display: grid;
@@ -2733,4 +2735,188 @@ p {
 @media (max-width: 560px) {
     .home-final-brands.home-final-brand-grid { grid-template-rows: repeat(3, minmax(48px, auto)); gap: 14px 16px; }
     .home-final-brand-grid img { height: 44px; max-height: 44px; max-width: 110px; }
+}
+
+
+/* REVISION 10 — process arrows are independent transition elements */
+.home-final-process {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr) 24px minmax(0, 1fr) 24px minmax(0, 1fr);
+    align-items: start;
+    gap: 12px;
+}
+.home-final-process article:not(:last-child)::after { content: none !important; display: none !important; }
+.home-final-process-arrow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding-top: 8px;
+    color: var(--blue);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1;
+}
+@media (max-width: 900px) {
+    .home-final-process { grid-template-columns: minmax(0, 1fr) 18px minmax(0, 1fr) 18px minmax(0, 1fr) 18px minmax(0, 1fr); gap: 8px; }
+    .home-final-process-arrow { font-size: 18px; }
+}
+@media (max-width: 560px) {
+    .home-final-process { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+    .home-final-process-arrow { justify-content: flex-start; padding: 0 0 0 12px; font-size: 20px; line-height: 1; }
+    .home-final-process-arrow::before { content: "↓"; }
+    .home-final-process-arrow { font-size: 0; }
+    .home-final-process-arrow::before { font-size: 20px; }
+}
+
+
+/* REVISION 11 — Solutions page content and layout */
+.solutions-hero .page-hero-content { max-width: 1200px; padding-top: 72px; padding-bottom: 72px; }
+.solutions-hero .page-hero-content h1 { max-width: 940px; font-size: clamp(36px, 4.3vw, 58px); line-height: 1.08; }
+.solutions-hero .solutions-hero-lead { margin: 0 0 14px; font-size: 19px; color: #fff; }
+.solutions-hero .page-hero-content > p:not(.eyebrow) { margin: 0 0 13px; max-width: 760px; }
+.solutions-hero .btn { margin-top: 18px; }
+.solutions-what-we-do { background: #f5f8fb; }
+.solutions-what-we-do .split { align-items: start; }
+.solutions-what-we-do .split h2 { max-width: 760px; }
+.solutions-what-we-do .split p:not(.label) { max-width: 800px; }
+.solutions-section-heading { max-width: 850px; margin: 0 auto 34px; text-align: center; }
+.solutions-section-heading h2 { margin: 8px auto 14px; }
+.solutions-section-heading > p:last-child { max-width: 760px; margin: 0 auto; }
+.solutions-capability-list { max-width: 1000px; margin: 0 auto; border-top: 1px solid var(--border); }
+.solutions-capability-list > div { display: grid; grid-template-columns: 64px minmax(0,1fr); gap: 18px; align-items: center; padding: 18px 8px; border-bottom: 1px solid var(--border); }
+.solutions-capability-number { color: var(--blue); font-size: 14px; font-weight: 700; letter-spacing: .08em; }
+.solutions-capability-list p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 0; }
+.solutions-capability-list p strong { min-width: 240px; color: var(--navy); }
+.solutions-capability-list p span { color: var(--muted); }
+.solutions-services { background: #081522; }
+.solutions-section-heading-dark h2 { color: #fff; }
+.solutions-section-heading-dark > p:last-child { color: #c8d5e2; }
+.solutions-lifecycle-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.solutions-lifecycle-card { min-width: 0; padding: 28px 30px; border: 1px solid rgba(190,210,230,.2); border-radius: 12px; background: linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018)); }
+.solutions-lifecycle-card .service-number { display: block; margin-bottom: 12px; color: #8bb8e7; font-size: 14px; font-weight: 700; }
+.solutions-lifecycle-card .service-word { display: block; margin-bottom: 12px; color: #8bb8e7; font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+.solutions-lifecycle-card h3 { margin: 0 0 13px; color: #fff; font-size: 21px; line-height: 1.3; }
+.solutions-lifecycle-card > p { margin: 0 0 18px; color: #d0dce8; line-height: 1.7; }
+.solutions-lifecycle-card > p strong { color: #fff; }
+.deliverables { padding-top: 16px; border-top: 1px solid rgba(190,210,230,.18); color: #fff; }
+.deliverables > strong { display: block; margin-bottom: 9px; font-size: 14px; }
+.deliverables ul { margin: 0; padding-left: 19px; color: #c8d5e2; }
+.deliverables li { margin: 6px 0; line-height: 1.5; }
+.solutions-final-cta h2 { max-width: 850px; }
+.solutions-final-cta > .section-container > p:not(.eyebrow) { max-width: 780px; }
+.solutions-final-cta .solutions-contact-line { margin-top: 28px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.14); color: #d0dce8; font-size: 14px; line-height: 1.8; }
+.solutions-contact-line a { color: #fff; text-decoration: underline; }
+/* The Our Approach process keeps its four icons and steps, without transition arrows. */
+.home-final-process-arrow, .home-final-process article:not(:last-child)::after { display: none !important; content: none !important; }
+@media (max-width: 760px) {
+  .solutions-hero .page-hero-content { padding-top: 56px; padding-bottom: 56px; }
+  .solutions-lifecycle-grid { grid-template-columns: 1fr; }
+  .solutions-lifecycle-card { padding: 24px 22px; }
+  .solutions-capability-list p { display: block; }
+  .solutions-capability-list p strong { display: block; min-width: 0; margin-bottom: 4px; }
+}
+
+/* REVISION 11 CORRECTION — evenly spaced process steps with no arrow columns */
+.home-final-process {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+.home-final-process article {
+    min-width: 0;
+    width: 100%;
+}
+.home-final-process-arrow,
+.home-final-process article:not(:last-child)::after {
+    display: none !important;
+    content: none !important;
+}
+@media (max-width: 900px) {
+    .home-final-process {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 28px;
+        row-gap: 24px;
+    }
+}
+@media (max-width: 560px) {
+    .home-final-process {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 18px;
+        row-gap: 22px;
+    }
+}
+
+
+/* REVISION 12 — six engineering capability disciplines, aligned with homepage styling */
+.solutions-engineering-capabilities {
+    background: #f2f6fa;
+    padding-top: 46px;
+    padding-bottom: 48px;
+}
+.solutions-engineering-heading {
+    max-width: 820px;
+    margin: 0 0 28px;
+}
+.solutions-engineering-heading .eyebrow {
+    margin-bottom: 9px;
+}
+.solutions-engineering-heading h2 {
+    max-width: 760px;
+    margin: 0 0 11px;
+    color: var(--navy);
+    font-size: clamp(27px, 3vw, 36px);
+    line-height: 1.18;
+}
+.solutions-engineering-heading > p:last-child {
+    max-width: 760px;
+    margin: 0;
+    color: #496985;
+    line-height: 1.65;
+}
+.solutions-engineering-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.solutions-engineering-card {
+    position: relative;
+    min-width: 0;
+    min-height: 190px;
+    padding: 23px 23px 22px;
+    border: 1px solid #d8e3ed;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(19, 48, 76, .035);
+}
+.solutions-engineering-number {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 750;
+    letter-spacing: .12em;
+}
+.solutions-engineering-card h3 {
+    margin: 0 0 9px;
+    color: var(--navy);
+    font-size: 18px;
+    line-height: 1.3;
+}
+.solutions-engineering-card p {
+    margin: 0;
+    color: #496985;
+    font-size: 14px;
+    line-height: 1.62;
+}
+@media (max-width: 900px) {
+    .solutions-engineering-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .solutions-engineering-card { min-height: 0; }
+}
+@media (max-width: 560px) {
+    .solutions-engineering-capabilities { padding-top: 30px; padding-bottom: 32px; }
+    .solutions-engineering-heading { margin-bottom: 21px; }
+    .solutions-engineering-grid { grid-template-columns: 1fr; gap: 12px; }
+    .solutions-engineering-card { padding: 19px 19px 18px; }
+    .solutions-engineering-number { margin-bottom: 9px; }
 }
