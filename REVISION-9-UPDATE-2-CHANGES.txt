@@ -1,0 +1,8 @@
+REVISION 9 — BRAND WORDING AND SLOGAN CONSISTENCY
+
+- Replaced the header and footer coverage statement with: “Delivering automation solutions across Australia.”
+- Removed the footer description: “Practical industrial automation and control engineering for new projects and existing systems.”
+- Removed the redundant “BASED IN MELBOURNE” footer label while retaining the Melbourne, Victoria location.
+- Removed the repeated “Based in Melbourne” wording from the About page introduction; the location remains visible in the shared header/footer.
+- Styled visible text uses of “Forward” in the Moving Systems Forward slogan in italic blue matching the logo slogan.
+- No other page content or assets intentionally changed.

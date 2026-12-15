@@ -1,6 +1,10 @@
-REVISION 9 — OUR APPROACH ARROW ALIGNMENT + PILZ LOGO
+REVISION 9 — HEADER, FOOTER & CONTACT LAYOUT UPDATE
 
-1. Re-aligned the transition arrows in Our Approach vertically with the centre of the process icons, while keeping each arrow centred in the 24px gap between adjacent steps.
-2. Replaced the Pilz logo asset with the user-provided PILZ logo image (yellow arrow and PILZ wordmark/tagline as supplied).
-3. Kept the existing 3x3 brand grid and the other eight brand logo assets unchanged.
-4. All prior website content and revisions retained.
+- Consolidated the location/coverage information into the left side of the shared header beside the Propel Controls logo and slogan artwork.
+- Moved phone and email to the top row on the right, with horizontal navigation directly underneath.
+- Rebuilt the shared footer in the requested order: Brand & Location, Get in Touch, and Quick Links.
+- Placed Melbourne location and Australia-wide coverage alongside the footer brand identity.
+- Arranged all six footer links horizontally with wrapping for narrower screens.
+- Kept the compact Direct Contact block in the left column beside the Contact enquiry form and tightened its spacing.
+- Applied the shared header and footer consistently across all six pages.
+- Preserved existing page content, assets, and interactive navigation behaviour.

@@ -1,0 +1,9 @@
+REVISION 8 — Contact spacing, numbering and shared footer contact details
+
+1. Restored clear vertical spacing above and below the WHAT TO INCLUDE section on Contact.
+2. Removed the 01 / 02 / 03 number markers from the Contact page project/requirments/objective guidance. The labels and descriptions remain.
+3. OUR APPROACH (Home/About) and WHERE WE WORK (Industries) retain the standard blue eyebrow colour on light backgrounds.
+4. Added the same Melbourne location, phone and email contact strip at the top of the footer on all six pages.
+5. Removed the duplicate contact line from the Solutions CTA because it now appears in the shared footer.
+
+No page copy, hero content, card content, imagery, navigation, or functionality was intentionally changed otherwise.

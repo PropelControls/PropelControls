@@ -14,20 +14,11 @@
 .technology-page .technology-hero .page-hero-content h1 { max-width:940px; font-size:clamp(36px,4.3vw,58px); line-height:1.08; margin-bottom:18px; }
 .technology-page .technology-hero .technology-hero-lead { margin:0 0 13px; max-width:760px; color:#fff; font-size:19px; line-height:1.55; }
 .technology-page .technology-hero .page-hero-content > p:not(.eyebrow) { max-width:760px; margin:0 0 13px; line-height:1.7; }
-<!-- .technology-page .technology-intro { padding:54px 0 58px; background:#fff; } -->
-<!-- .technology-page .technology-intro .eyebrow { color:var(--blue); margin:0 0 9px; } -->
-<!-- .technology-page .technology-intro .split { align-items:start; } -->
-<!-- .technology-page .technology-intro .label { color:var(--blue); } -->
-<!-- .technology-page .technology-intro .split h2 { max-width:760px; color:var(--navy); } -->
-<!-- .technology-page .technology-intro .split p:not(.label) { max-width:800px; color:#496985; line-height:1.75; } -->
-
-
-.technology-page .technology-section { padding:54px 0 60px; background:#fff; }
-.technology-page .technology-section .eyebrow { color:var(--blue); margin:0 0 9px; }
-.technology-page .technology-intro-grid { display:grid; grid-template-columns:minmax(180px,.55fr) minmax(0,1.45fr); gap:54px; align-items:start; }
-.technology-page .technology-intro-grid h2 { max-width:760px; color:var(--navy); font-size:clamp(28px,3vw,38px); line-height:1.18; margin:0 0 16px; }
-.technology-page .technology-intro-grid p:not(.eyebrow) { max-width:820px; color:#496985; font-size:15px; line-height:1.75; margin:0 0 12px; }
-
+.technology-page .technology-intro { padding:54px 0 58px; background:#fff; }
+.technology-page .technology-intro .split { align-items:start; }
+.technology-page .technology-intro .label { color:var(--blue); }
+.technology-page .technology-intro .split h2 { max-width:760px; color:var(--navy); }
+.technology-page .technology-intro .split p:not(.label) { max-width:800px; color:#496985; line-height:1.75; }
 .technology-page .technology-areas { background:#fff; color:var(--navy); padding:54px 0 62px; }
 .technology-page .technology-areas-heading { max-width:820px; margin:0 0 30px; }
 .technology-page .technology-areas-heading .eyebrow { color:var(--blue); margin:0 0 8px; }
@@ -56,7 +47,7 @@
 @keyframes technologyReveal { from {opacity:.4; transform:translateY(-3px)} to {opacity:1; transform:translateY(0)} }
 .technology-page .technology-brands { padding:54px 0 58px; background:#f5f8fb; }
 .technology-page .technology-brands .brands-header { align-items:start; }
-.technology-page .technology-brands .brands-header h2 { color:var(--navy);    font-size: clamp(28px, 3vw, 36px); line-height: 1.2;  }
+.technology-page .technology-brands .brands-header h2 { color:var(--navy); }
 .technology-page .technology-brands .brands-header > p { color:#496985; line-height:1.75; }
 .technology-page .technology-brands .brands-note { max-width:850px; color:#496985; line-height:1.7; }
 .technology-page .technology-working-across { margin-top:28px; padding-top:22px; border-top:1px solid #d5e1ec; }
@@ -73,22 +64,28 @@
 </head>
 <body>
 <header class="header">
-    <a class="brand" href="index.html" aria-label="Propel Controls home">
-        <img src="assets/LogoBlue.png" alt="Propel Controls logo">
-    </a>
-
-    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation">
-        <span aria-hidden="true">☰</span>
-    </button>
-
-    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
-        <a href="index.html" data-page="index.html">Home</a>
-        <a href="solutions.html" data-page="solutions.html">Solutions</a>
-        <a href="industries.html" data-page="industries.html">Industries</a>
-        <a href="technology.html" data-page="technology.html" class="active" aria-current="page">Technology</a>
-        <a href="about.html" data-page="about.html">About</a>
-        <a href="contact.html" data-page="contact.html">Contact</a>
-    </nav>
+    <div class="header-left">
+        <a class="brand" href="index.html" aria-label="Propel Controls home"><img src="assets/LogoBlue.png" alt="Propel Controls logo"></a>
+        <div class="header-location" aria-label="Location and service coverage">
+            <span class="header-location-city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Melbourne, Victoria</span></span>
+            <span class="header-location-coverage">Delivering automation solutions across Australia.</span>
+        </div>
+    </div>
+    <div class="header-right">
+        <div class="header-contacts" aria-label="Contact details">
+            <a href="tel:+61430093954" aria-label="Call Propel Controls +61 430 093 954"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><span>+61 430 093 954</span></a>
+            <a href="mailto:hello@propelcontrols.com.au" aria-label="Email Propel Controls hello@propelcontrols.com.au"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>hello@propelcontrols.com.au</span></a>
+        </div>
+        <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span aria-hidden="true">☰</span></button>
+        <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="solutions.html" data-page="solutions.html">Solutions</a>
+            <a href="industries.html" data-page="industries.html">Industries</a>
+            <a href="technology.html" data-page="technology.html" class="active" aria-current="page">Technology</a>
+            <a href="about.html" data-page="about.html">About</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+        </nav>
+    </div>
 </header>
 <main class="technology-page">
 
@@ -104,19 +101,15 @@
     </div>
 </section>
 
-
-    <!-- 02 | OUR TECHNOLOGY-->
-<section class="technology-section">
-    <div class="section-container technology-intro-grid">
-        <div><p class="eyebrow">OUR TECHNOLOGY</p></div>
-        <div>
-            <h2>Different Technologies. One Integrated System.</h2>
+<section class="intro-standard technology-intro">
+    <div class="section-container intro-layout">
+        <div class="intro-heading"><p class="eyebrow">OUR TECHNOLOGY</p><h2>Different Technologies. One Integrated System.</h2></div>
+        <div class="intro-copy">
             <p>Modern industrial automation relies on multiple technologies working together, from electrical hardware and controllers to industrial networks, drives, safety systems, visualisation, and operational data.</p>
             <p>We take a system-level approach, understanding how these technologies interact to support reliable operation, effective integration, and future system improvements.</p>
         </div>
     </div>
 </section>
-
 
 <section class="technology-areas">
     <div class="section-container">
@@ -167,7 +160,7 @@
         <div class="brands-header">
             <div>
                 <p class="eyebrow">PLATFORMS &amp; BRANDS</p>
-                <h2>Familiar With<br><span>What You Already Have.</span></h2>
+                <h2 class="shared-promo-heading">Familiar With<br><span>What You Already Have.</span></h2>
             </div>
             <p>Industrial facilities often operate equipment from multiple manufacturers and across different generations of automation technology.</p>
         </div>
@@ -186,7 +179,7 @@
 <section class="final-cta technology-final-cta">
     <div class="section-container">
         <p class="eyebrow">YOUR SYSTEM</p>
-        <h2>Working With a Particular Automation Platform?</h2>
+        <h2 class="shared-promo-heading">Working With a Particular Automation Platform?</h2>
         <p>Whether you're developing a new automation system, integrating equipment from different manufacturers, or upgrading existing control technology, Propel Controls can help.</p>
         <p><strong>Tell us about your equipment, platform, or technical challenge.</strong></p>
         <a class="btn primary" href="contact.html">Discuss your system →</a>
@@ -195,27 +188,38 @@
 
 </main>
 <footer class="footer">
-    <div class="section-container footer-grid">
+    <div class="section-container footer-grid footer-grid-redesign">
         <div class="footer-brand">
-            <a href="index.html" aria-label="Propel Controls home">
-                <img src="assets/LogoBlue.png" alt="Propel Controls" class="footer-logo">
-            </a>
-            <p>Moving Systems Forward</p>
+            <div class="footer-brand-layout">
+                <div class="footer-brand-identity">
+                    <a href="index.html" aria-label="Propel Controls home"><img src="assets/LogoBlue.png" alt="Propel Controls" class="footer-logo"></a>
+                </div>
+                <div class="footer-brand-location">
+                    
+                    <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Melbourne, Victoria, Australia</span></p>
+                    <p class="footer-coverage">Delivering automation solutions across Australia.</p>
+                </div>
+            </div>
+            
         </div>
-
-        <nav class="footer-links" aria-label="Footer navigation">
-            <a href="index.html">Home</a>
-            <a href="solutions.html">Solutions</a>
-            <a href="industries.html">Industries</a>
-            <a href="technology.html">Technology</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
+        <div class="footer-contact-details" aria-label="Get in touch">
+            <h2>GET IN TOUCH</h2>
+            <a class="footer-contact-item" href="tel:+61430093954" aria-label="Phone: +61 430 093 954"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><span>+61 430 093 954</span></a>
+            <a class="footer-contact-item" href="mailto:hello@propelcontrols.com.au" aria-label="Email: hello@propelcontrols.com.au"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>hello@propelcontrols.com.au</span></a>
+        </div>
+        <nav class="footer-links footer-quick-links" aria-label="Quick links">
+            <h2>QUICK LINKS</h2>
+            <div class="footer-quick-links-list">
+                <a href="index.html">Home</a>
+                <a href="solutions.html">Solutions</a>
+                <a href="industries.html">Industries</a>
+                <a href="technology.html">Technology</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
         </nav>
     </div>
-
-    <div class="footer-bottom">
-        © 2026 Propel Controls. All rights reserved.
-    </div>
+    <div class="footer-bottom">© 2026 Propel Controls. All rights reserved.</div>
 </footer>
 <script src="script.js"></script>
 </body>

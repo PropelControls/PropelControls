@@ -231,7 +231,7 @@ a {
 
     font-weight: 700;
 
-    color: var(--blue-light);
+    color: var(--blue);
 
     text-transform: uppercase;
 }
@@ -258,7 +258,7 @@ a {
     height: 1px;
 
     background:
-        var(--blue-light);
+        var(--blue);
 }
 
 
@@ -2919,4 +2919,326 @@ p {
     .solutions-engineering-grid { grid-template-columns: 1fr; gap: 12px; }
     .solutions-engineering-card { padding: 19px 19px 18px; }
     .solutions-engineering-number { margin-bottom: 9px; }
+}
+
+
+/* =========================================================
+   SHARED PAGE INTRO — Contact layout used across About,
+   Industries, Technology and Contact.
+   ========================================================= */
+.intro-standard {
+    padding: 54px 0 58px;
+    background: #fff;
+}
+.intro-standard .intro-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    gap: 60px;
+    align-items: start;
+}
+.intro-standard .intro-heading .eyebrow {
+    color: var(--blue);
+    margin: 0 0 8px;
+}
+.intro-standard .intro-heading h2 {
+    max-width: 460px;
+    color: var(--navy);
+    font-size: clamp(27px, 3vw, 36px);
+    line-height: 1.2;
+    margin: 0;
+}
+.intro-standard .intro-copy p {
+    color: #496985;
+    line-height: 1.75;
+    margin: 0 0 14px;
+}
+.intro-standard .intro-copy p:last-child { margin-bottom: 0; }
+@media (max-width: 900px) {
+    .intro-standard .intro-layout { gap: 28px; }
+}
+@media (max-width: 760px) {
+    .intro-standard { padding: 38px 0 44px; }
+    .intro-standard .intro-layout { grid-template-columns: 1fr; gap: 16px; }
+    .intro-standard .intro-heading h2 { max-width: 620px; }
+}
+
+
+/* Shared eyebrow colour: blue on light sections, light blue on dark sections. */
+.page-hero-content > .eyebrow,
+.final-cta .eyebrow,
+.industries-final-cta .eyebrow,
+.solutions-services .eyebrow { color: #8bb8e7; }
+.page-hero-content > .eyebrow::before,
+.final-cta .eyebrow::before,
+.industries-final-cta .eyebrow::before,
+.solutions-services .eyebrow::before { background: #8bb8e7; }
+.home-final-cta-copy .eyebrow::before { background: #8bb8e7; }
+
+
+/* Revision 8 — restore generous spacing around the Contact inclusion section. */
+.contact-include { padding: 68px 0 72px; }
+@media (max-width: 760px) {
+  .contact-include { padding: 46px 0 50px; }
+}
+
+/* Consistent contact details band at the top of every page footer. */
+.footer-contact-strip {
+  width: min(var(--max-width), calc(100% - 48px));
+  margin: 0 auto 22px;
+  padding: 0 0 18px;
+  border-bottom: 1px solid var(--border);
+  color: #c8d5e2;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.footer-contact-strip p { margin: 0; max-width: none; font-size: inherit; }
+.footer-contact-strip strong { color: #fff; font-weight: 700; }
+.footer-contact-strip a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 760px) {
+  .footer-contact-strip { width: calc(100% - 40px); margin-bottom: 18px; padding-bottom: 14px; }
+}
+
+
+/* =========================================================
+   REVISION 9 — LOCATION BAR, SHARED FOOTER & DIRECT CONTACT
+   ========================================================= */
+.top-info-bar {
+    position: relative;
+    z-index: 1001;
+    background: #10263f;
+    color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.top-info-inner {
+    width: min(var(--max-width), calc(100% - 48px));
+    min-height: 42px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+.top-info-location { margin: 0; color: #fff; font-size: 11px; line-height: 1.45; letter-spacing: .01em; }
+.top-info-location span { color: #8dbbeA; padding: 0 5px; }
+.top-info-contacts { display: flex; align-items: center; gap: 20px; }
+.top-info-contacts a, .footer-contact-item, .contact-direct-block > a, .contact-direct-block > div {
+    display: inline-flex; align-items: center; gap: 8px; text-decoration: none;
+}
+.top-info-contacts a { color: #fff; font-size: 11px; white-space: nowrap; }
+.top-info-bar svg, .footer-contact-details svg, .contact-direct-block svg {
+    width: 15px; height: 15px; flex: 0 0 15px; fill: none; stroke: #8dbbea; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+}
+.top-info-contacts a:hover, .footer-contact-item:hover { color: #8dbbea; }
+
+.footer { padding: 38px 0 12px; }
+.footer-grid-redesign {
+    display: grid;
+    grid-template-columns: minmax(0,1.45fr) minmax(130px,.7fr) minmax(220px,1fr);
+    align-items: start;
+    gap: 42px;
+}
+.footer-brand { min-width: 0; }
+.footer-logo { width: 165px; }
+.footer-brand .footer-tagline { margin: 10px 0 5px; color: #fff; font-size: 14px; font-weight: 650; }
+.footer-brand .footer-description { margin: 0; max-width: 390px; color: #9dafc0; font-size: 12px; line-height: 1.7; }
+.footer-quick-links { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.footer-quick-links h2, .footer-contact-details h2 { margin: 2px 0 5px; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+.footer-quick-links a { color: #9dafc0; font-size: 12px; }
+.footer-contact-details { display: flex; flex-direction: column; align-items: flex-start; gap: 13px; }
+.footer-contact-item { color: #c8d5e2; font-size: 12px; line-height: 1.5; }
+.footer-contact-item svg { width: 16px; height: 16px; flex-basis: 16px; }
+.footer-location-item { display: flex; align-items: center; gap: 8px; color: #c8d5e2; font-size: 12px; line-height: 1.5; }
+.footer-bottom { margin-top: 28px; }
+
+.contact-direct-block { margin-top: 24px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.16); }
+.contact-direct-block .eyebrow { margin: 0 0 8px; color: #8dbbea; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
+.contact-direct-block h3 { margin: 0 0 6px; color: #fff; font-size: 15px; }
+.contact-direct-block .contact-direct-intro { margin: 0 0 14px; color: #c9d6e2; font-size: 12px; line-height: 1.6; }
+.contact-direct-block > a, .contact-direct-block > div { display: flex; margin-top: 11px; color: #fff; font-size: 12px; line-height: 1.5; }
+.contact-direct-block > a:hover { color: #8dbbea; }
+
+@media (max-width: 900px) {
+    .top-info-inner { width: calc(100% - 40px); }
+    .top-info-location { max-width: 52%; }
+    .top-info-contacts { gap: 12px; }
+    .footer-grid-redesign { grid-template-columns: minmax(0,1.2fr) minmax(120px,.7fr); gap: 30px; }
+    .footer-contact-details { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center; gap: 12px; }
+    .footer-contact-details h2 { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+    .top-info-inner { width: calc(100% - 40px); min-height: 0; padding: 9px 0 10px; flex-direction: column; align-items: flex-start; gap: 7px; }
+    .top-info-location { max-width: none; font-size: 10px; }
+    .top-info-contacts { width: 100%; flex-wrap: wrap; gap: 7px 16px; }
+    .top-info-contacts a { font-size: 10px; }
+    .top-info-bar svg { width: 13px; height: 13px; flex-basis: 13px; }
+    .footer-grid-redesign { display: flex; flex-direction: column; align-items: flex-start; gap: 26px; }
+    .footer-contact-details { width: 100%; display: flex; align-items: flex-start; gap: 12px; }
+    .footer-quick-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: 100%; gap: 12px 20px; }
+    .footer-quick-links h2 { grid-column: 1 / -1; }
+    .footer-contact-details h2 { margin-bottom: 2px; }
+    .footer-bottom { margin-top: 24px; }
+    .contact-direct-block { margin-top: 20px; padding-top: 18px; }
+}
+@media (max-width: 420px) {
+    .top-info-contacts { flex-direction: column; align-items: flex-start; }
+}
+
+
+/* =========================================================
+   REVISION 9 UPDATE — CONSOLIDATED HEADER & THREE-COLUMN FOOTER
+   ========================================================= */
+.header {
+    height: auto;
+    min-height: 104px;
+    padding: 13px max(4%, calc((100% - var(--max-width)) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.header-left { display:flex; align-items:center; gap:24px; min-width:0; }
+.header .brand img { width:174px; height:auto; display:block; }
+.header-location { display:flex; flex-direction:column; gap:5px; max-width:245px; min-width:0; }
+.header-location-city { display:flex; align-items:center; gap:7px; color:#fff; font-size:12px; font-weight:700; white-space:nowrap; }
+.header-location-city svg { width:15px; height:15px; flex:0 0 15px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.header-location-coverage { color:#9dafc0; font-size:10px; line-height:1.45; }
+.header-right { display:flex; flex-direction:column; align-items:flex-end; justify-content:center; gap:13px; min-width:0; }
+.header-contacts { display:flex; align-items:center; justify-content:flex-end; gap:22px; }
+.header-contacts a { display:inline-flex; align-items:center; gap:8px; color:#d5e0eb; font-size:11px; white-space:nowrap; text-decoration:none; }
+.header-contacts a:hover { color:#fff; }
+.header-contacts svg { width:15px; height:15px; flex:0 0 15px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.header .main-nav { display:flex; align-items:center; justify-content:flex-end; gap:clamp(12px,1.65vw,25px); }
+.header .main-nav a { font-size:12px; white-space:nowrap; }
+.header .main-nav a:last-child { padding:8px 14px; }
+.header .menu { display:none; }
+
+.footer { padding:38px 0 12px; }
+.footer-grid-redesign { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(190px,.85fr) minmax(300px,1.35fr); align-items:start; gap:38px; }
+.footer-brand-layout { display:flex; align-items:center; gap:22px; min-width:0; }
+.footer-brand-identity { flex:0 0 auto; }
+.footer-logo { width:155px; }
+.footer-brand-location { min-width:0; padding-left:20px; border-left:1px solid rgba(255,255,255,.14); }
+.footer-brand-location h2,.footer-quick-links h2,.footer-contact-details h2 { margin:2px 0 10px; color:#fff; font-size:11px; font-weight:700; letter-spacing:.12em; }
+.footer-brand-location p { display:flex; align-items:flex-start; gap:7px; margin:0; color:#c8d5e2; font-size:11px; line-height:1.5; }
+.footer-brand-location svg { width:14px; height:14px; flex:0 0 14px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.footer-brand-location .footer-coverage { display:block; margin:5px 0 0 21px; max-width:185px; color:#9dafc0; font-size:10px; line-height:1.55; }
+.footer-brand .footer-description { margin:14px 0 0; max-width:390px; color:#9dafc0; font-size:11px; line-height:1.65; }
+.footer-contact-details { display:flex; flex-direction:column; align-items:flex-start; gap:13px; }
+.footer-contact-item { display:inline-flex; align-items:center; gap:8px; color:#c8d5e2; font-size:11px; line-height:1.5; text-decoration:none; }
+.footer-contact-item svg { width:15px; height:15px; flex:0 0 15px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.footer-contact-item:hover,.footer-quick-links a:hover { color:#fff; }
+.footer-quick-links { display:flex; flex-direction:column; align-items:flex-start; gap:10px; }
+.footer-quick-links-list { display:flex; flex-wrap:wrap; align-items:center; column-gap:15px; row-gap:10px; }
+.footer-quick-links-list a { color:#9dafc0; font-size:11px; white-space:nowrap; }
+.footer-bottom { margin-top:28px; }
+
+@media (max-width:1100px) {
+    .header { padding-left:24px; padding-right:24px; gap:18px; }
+    .header-left { gap:16px; }
+    .header .brand img { width:155px; }
+    .header-location { max-width:190px; }
+    .header-contacts { gap:13px; }
+    .header-contacts a { font-size:10px; }
+    .header .main-nav { gap:12px; }
+    .header .main-nav a { font-size:11px; }
+    .footer-grid-redesign { grid-template-columns:minmax(0,1.25fr) minmax(175px,.8fr) minmax(260px,1.15fr); gap:24px; }
+    .footer-brand-layout { gap:14px; }
+    .footer-brand-location { padding-left:14px; }
+    .footer-logo { width:140px; }
+    .footer-quick-links-list { column-gap:12px; }
+}
+@media (max-width:900px) {
+    .header { min-height:100px; align-items:center; }
+    .header-location { max-width:175px; }
+    .header .brand img { width:142px; }
+    .header-right { gap:10px; }
+    .header-contacts { gap:10px; }
+    .header-contacts a { font-size:9px; gap:5px; }
+    .header-contacts svg { width:13px; height:13px; flex-basis:13px; }
+    .header .main-nav { gap:9px; }
+    .header .main-nav a { font-size:10px; }
+    .header .main-nav a:last-child { padding:7px 10px; }
+    .footer-grid-redesign { grid-template-columns:minmax(0,1fr) minmax(180px,.75fr); gap:28px; }
+    .footer-brand { grid-column:1/-1; }
+    .footer-brand-layout { justify-content:flex-start; }
+    .footer-brand-location { min-width:225px; }
+    .footer-contact-details { grid-column:1; }
+    .footer-quick-links { grid-column:2; }
+}
+@media (max-width:760px) {
+    .header { min-height:92px; padding:12px 18px; align-items:flex-start; }
+    .header-left { align-items:center; gap:11px; max-width:calc(100% - 44px); }
+    .header .brand img { width:132px; }
+    .header-location { max-width:145px; gap:4px; }
+    .header-location-city { font-size:10px; }
+    .header-location-city svg { width:13px; height:13px; flex-basis:13px; }
+    .header-location-coverage { font-size:9px; }
+    .header-right { display:block; }
+    .header-contacts { position:absolute; left:18px; right:58px; bottom:9px; justify-content:flex-start; gap:14px; }
+    .header-contacts a { font-size:9px; }
+    .header-contacts a:last-child span { max-width:190px; overflow:hidden; text-overflow:ellipsis; }
+    .header .menu { display:block; position:absolute; top:22px; right:18px; padding:5px; color:#fff; font-size:22px; line-height:1; }
+    .header .main-nav { display:none; position:absolute; top:100%; left:0; right:0; padding:12px 20px 18px; background:#07111f; border-bottom:1px solid var(--border); flex-direction:column; align-items:stretch; gap:0; }
+    .header .main-nav.open { display:flex; }
+    .header .main-nav a { padding:12px 0; font-size:13px; }
+    .header .main-nav a:last-child { margin-top:6px; text-align:center; }
+    .footer-grid-redesign { display:flex; flex-direction:column; align-items:stretch; gap:25px; }
+    .footer-brand-layout { flex-wrap:wrap; gap:14px 18px; }
+    .footer-brand-location { min-width:0; max-width:220px; }
+    .footer-brand .footer-description { margin-top:10px; }
+    .footer-contact-details { width:100%; gap:11px; }
+    .footer-quick-links { width:100%; }
+    .footer-quick-links-list { width:100%; column-gap:17px; row-gap:12px; }
+    .footer-quick-links-list a { font-size:11px; }
+    .footer-bottom { margin-top:24px; }
+}
+@media (max-width:420px) {
+    .header { min-height:100px; }
+    .header .brand img { width:116px; }
+    .header-left { gap:8px; }
+    .header-location { max-width:130px; }
+    .header-location-coverage { font-size:8px; }
+    .header-contacts { gap:9px; }
+    .header-contacts a { font-size:8px; }
+    .header-contacts a:last-child span { max-width:155px; }
+    .footer-brand-layout { align-items:flex-start; }
+    .footer-logo { width:132px; }
+    .footer-brand-location { padding-left:12px; }
+}
+
+/* Keep Direct Contact compact within the left-hand column beside the enquiry form. */
+.contact-direct-block { margin-top:18px; padding-top:16px; }
+.contact-direct-block .contact-direct-intro { margin-bottom:9px; }
+.contact-direct-block > a,.contact-direct-block > div { margin-top:8px; }
+@media (max-width:760px) { .contact-direct-block { margin-top:16px; padding-top:14px; } }
+
+
+/* Brand slogan emphasis: match the blue italic "Forward" in the logo. */
+.slogan-forward { color: #00c2eb; font-style: italic; }
+
+
+/* Shared promotional headings — matched to the Industries intro heading. */
+.shared-promo-heading {
+    font-family: inherit;
+    font-size: clamp(27px, 3vw, 36px);
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+
+/* REVISION 9 FOLLOW-UP — explicitly align the two promotional headings
+   with the Industries intro heading, and match the homepage hero title
+   to the Solutions hero title. */
+.home-final-cta .shared-promo-heading,
+.industries-final-cta .shared-promo-heading {
+    font-family: inherit;
+    font-size: clamp(27px, 3vw, 36px);
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+}
+
+.home-page-hero .page-hero-content h1 {
+    max-width: 940px;
+    font-size: clamp(36px, 4.3vw, 58px);
+    line-height: 1.08;
 }

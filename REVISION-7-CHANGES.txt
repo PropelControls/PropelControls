@@ -1,7 +1,7 @@
-Revision 7 changes
-===================
-- Updated the Electrical & Control Design icon to a monochrome outline drawing inspired by the user-provided reference.
-- Updated the PLC & Control Systems icon to a modular PLC rack/chassis with a CPU module on the left and three I/O modules on the right.
-- Removed the enclosing outer square/frame from both icons while retaining the internal module outlines.
-- Kept the five homepage services and their approved wording unchanged.
-- Preserved all other website content and assets from Revision 6.
+REVISION 7 — EYEBROW COLOUR, CONTACT INTRO AND CARD NUMBER CLEANUP
+
+1. Standardised section eyebrow labels to the same Propel blue used by OUR TECHNOLOGY / WHO WE ARE across light-background sections, including the homepage and Solutions page. Dark hero and CTA sections retain a light-blue label for contrast.
+2. Updated WHAT TO INCLUDE to use the same shared two-column intro layout and typography as START A CONVERSATION.
+3. Removed visible numeric labels from the About approach cards, Industries cards, and Solutions engineering capability cards. Card titles and content remain unchanged.
+
+No wording, images, logos, navigation, scripts, or expandable panel content changed.
