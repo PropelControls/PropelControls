@@ -3062,7 +3062,7 @@ p {
     .top-info-location { max-width: 52%; }
     .top-info-contacts { gap: 12px; }
     .footer-grid-redesign { grid-template-columns: minmax(0,1.2fr) minmax(120px,.7fr); gap: 30px; }
-    .footer-contact-details { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center; gap: 12px; }
+    .footer-contact-details { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center; column-gap: 12px; row-gap: 7px; }
     .footer-contact-details h2 { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
@@ -3123,7 +3123,7 @@ p {
 .footer-brand-location svg { width:14px; height:14px; flex:0 0 14px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
 .footer-brand-location .footer-coverage { display:block; margin:5px 0 0 21px; max-width:185px; color:#9dafc0; font-size:10px; line-height:1.55; }
 .footer-brand .footer-description { margin:14px 0 0; max-width:390px; color:#9dafc0; font-size:11px; line-height:1.65; }
-.footer-contact-details { display:flex; flex-direction:column; align-items:flex-start; gap:13px; }
+.footer-contact-details { display:flex; flex-direction:column; align-items:flex-start; gap:7px; }
 .footer-contact-item { display:inline-flex; align-items:center; gap:8px; color:#c8d5e2; font-size:11px; line-height:1.5; text-decoration:none; }
 .footer-contact-item svg { width:15px; height:15px; flex:0 0 15px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
 .footer-contact-item:hover,.footer-quick-links a:hover { color:#fff; }
@@ -3186,7 +3186,7 @@ p {
     .footer-brand-layout { flex-wrap:wrap; gap:14px 18px; }
     .footer-brand-location { min-width:0; max-width:220px; }
     .footer-brand .footer-description { margin-top:10px; }
-    .footer-contact-details { width:100%; gap:11px; }
+    .footer-contact-details { width:100%; gap:7px; }
     .footer-quick-links { width:100%; }
     .footer-quick-links-list { width:100%; column-gap:17px; row-gap:12px; }
     .footer-quick-links-list a { font-size:11px; }
@@ -3241,4 +3241,401 @@ p {
     max-width: 940px;
     font-size: clamp(36px, 4.3vw, 58px);
     line-height: 1.08;
+}
+
+
+/* REVISION 15 — HOME HERO, CONTACT INTRO SPACING & NAV WEIGHT */
+/* Keep the homepage slogan typography and line break consistent with About. */
+.home-page-hero .page-hero-content h1 { color: #fff; }
+.home-page-hero .page-hero-content h1 > span { color: #fff; }
+.home-page-hero .page-hero-content h1 .slogan-forward { color: #00c2eb; }
+
+/* Give the two guidance paragraphs more breathing room above and below. */
+.contact-include { padding-top: 48px; padding-bottom: 48px; }
+.contact-include .intro-copy p { margin-top: 0; margin-bottom: 18px; }
+.contact-include .intro-copy p:last-child { margin-bottom: 0; }
+
+/* Stronger navigation labels in both shared navigation areas. */
+.header .main-nav a,
+.footer-quick-links-list a { font-weight: 700; }
+
+/* REVISION 16 — Fluid wide-screen layout preview.
+   Desktop containers use 95% of the available viewport instead of a fixed 1200px cap.
+   Text-specific max-width rules remain in place for comfortable reading. */
+@media (min-width: 761px) {
+  .wrap,
+  .section-container,
+  .footer-contact-strip,
+  .top-info-inner {
+    width: 95%;
+    max-width: none;
+  }
+
+  .home-final-cta .section-container,
+  .solutions-hero .page-hero-content {
+    width: 95%;
+    max-width: none;
+  }
+}
+
+/* =========================================================
+   REVISION 17 — FULL-WIDTH HEADER/FOOTER, ALIGNMENT & CARD SPACING
+   ========================================================= */
+@media (min-width: 761px) {
+    /* Let the shared header use the same fluid desktop canvas as page content. */
+    .header {
+        padding-left: 2.5%;
+        padding-right: 2.5%;
+    }
+
+    /* Keep the footer columns wide, with a full-viewport copyright divider. */
+    .footer-grid-redesign {
+        width: 95%;
+        max-width: none;
+    }
+
+    .footer-bottom {
+        width: 100%;
+        max-width: none;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 12px 2.5% 0;
+    }
+
+    /* Match the left edge of the homepage section-heading separators. */
+    .home-final-approach-copy > .eyebrow,
+    .home-final-copy > .eyebrow {
+        text-align: left;
+    }
+
+    /* Reduce unnecessary card height and bottom whitespace while retaining
+       consistent internal spacing and natural content height. */
+    .service-card {
+        min-height: 0;
+        padding: 23px 24px 21px;
+    }
+    .service-card p {
+        margin-top: 12px;
+        padding-top: 0;
+    }
+    .technology-card {
+        min-height: 0;
+        padding: 20px 22px;
+        gap: 15px;
+    }
+    .matter-card,
+    .industry-card,
+    .technology-detail-card {
+        padding-bottom: 21px;
+    }
+    .industry-card h3,
+    .technology-detail-card h3 {
+        margin-top: 15px;
+    }
+}
+
+/* Align all secondary-page hero copy to the homepage's left edge. */
+.industries-page .industries-hero .page-hero-content,
+.technology-page .technology-hero .page-hero-content,
+.about-page .about-hero .page-hero-content,
+.contact-page .contact-hero .page-hero-content {
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+}
+.industries-page .industries-hero .page-hero-content > *,
+.technology-page .technology-hero .page-hero-content > *,
+.about-page .about-hero .page-hero-content > *,
+.contact-page .contact-hero .page-hero-content > * {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+@media (max-width: 760px) {
+    .footer-bottom {
+        width: 100%;
+        max-width: none;
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+/* REVISION 18 — targeted card-height and secondary hero alignment corrections */
+@media (min-width: 761px) {
+    /* Match the homepage hero's 95% content width and left edge on every page. */
+    .industries-page .industries-hero .page-hero-content,
+    .technology-page .technology-hero .page-hero-content,
+    .about-page .about-hero .page-hero-content,
+    .contact-page .contact-hero .page-hero-content {
+        width: 95%;
+        max-width: none;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: left;
+    }
+
+    /* Let cards size to their content instead of retaining oversized minimum heights. */
+    .service-card,
+    .technology-card,
+    .matter-card,
+    .industry-card,
+    .technology-detail-card,
+    .solutions-engineering-card,
+    .about-step,
+    .about-value,
+    .industries-page .industries-card {
+        min-height: 0;
+        padding-bottom: 20px;
+    }
+
+    .technology-card {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
+    .service-card p {
+        margin-top: 12px;
+        padding-top: 0;
+    }
+
+    .solutions-engineering-card {
+        padding-top: 21px;
+    }
+
+    .about-page .about-step,
+    .about-page .about-value {
+        padding-top: 21px;
+    }
+
+    .about-page .about-step-number {
+        margin-bottom: 16px;
+    }
+
+    .industries-page .industries-card {
+        padding-top: 20px;
+    }
+
+    .industries-page .industries-card-number {
+        margin-bottom: 12px;
+    }
+}
+
+@media (min-width: 761px) {
+    /* Avoid forcing shorter cards to fill the height of the tallest card in a row. */
+    .matters-grid,
+    .industry-grid,
+    .technology-detail-grid,
+    .solutions-engineering-grid,
+    .industries-page .industries-card-grid,
+    .about-page .about-approach-grid,
+    .about-page .about-values-grid {
+        align-items: start;
+    }
+
+    .matter-card,
+    .industry-card,
+    .technology-detail-card,
+    .solutions-engineering-card,
+    .about-page .about-step,
+    .about-page .about-value,
+    .industries-page .industries-card {
+        height: auto;
+    }
+}
+
+/* =========================================================
+   REVISION 19 — LARGER BRAND MARK & HEADER LOCATION DIVIDER
+   ========================================================= */
+@media (min-width: 1101px) {
+    .header .brand img { width: 205px; }
+    .header-location { padding-left: 24px; border-left: 1px solid rgba(255,255,255,.18); }
+    .footer-logo { width: 190px; }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+    .header .brand img { width: 180px; }
+    .header-location { padding-left: 16px; border-left: 1px solid rgba(255,255,255,.18); }
+    .footer-logo { width: 165px; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+    .header .brand img { width: 158px; }
+    .header-location { padding-left: 13px; border-left: 1px solid rgba(255,255,255,.18); }
+    .footer-logo { width: 165px; }
+}
+@media (max-width: 760px) {
+    .header .brand img { width: 132px; }
+    .header-location { padding-left: 11px; border-left: 1px solid rgba(255,255,255,.18); }
+    .footer-logo { width: 145px; }
+}
+@media (max-width: 420px) {
+    .header .brand img { width: 116px; }
+    .header-location { padding-left: 9px; }
+    .footer-logo { width: 132px; }
+}
+
+/* REVISION 20 — align Our Approach divider with Automation & Control divider */
+@media (min-width: 901px) {
+    .home-final-approach-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 40px;
+    }
+    .home-final-process {
+        gap: 12px;
+    }
+}
+
+
+/* REVISION 21 — FOOTER MIRRORS THE HEADER */
+.footer {
+    padding: 13px 2.5% 0;
+    background: rgba(7,17,31,0.98);
+    border-top: 1px solid var(--border);
+}
+.footer-header-layout {
+    width: 100%;
+    min-height: 104px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+.footer-header-left { display:flex; align-items:center; gap:24px; min-width:0; }
+.footer-brand-link { display:block; flex:0 0 auto; line-height:0; }
+.footer-logo { width:190px; height:auto; display:block; }
+.footer-header-location { display:flex; flex-direction:column; gap:5px; max-width:245px; min-width:0; padding-left:24px; border-left:1px solid rgba(255,255,255,.18); }
+.footer-location-city { display:flex; align-items:center; gap:7px; color:#fff; font-size:12px; font-weight:700; white-space:nowrap; }
+.footer-location-city svg { width:15px; height:15px; flex:0 0 15px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.footer-location-coverage { color:#9dafc0; font-size:10px; line-height:1.45; }
+.footer-header-right { display:flex; flex-direction:column; align-items:flex-end; justify-content:center; gap:13px; min-width:0; }
+.footer-header-contacts { display:flex; align-items:center; justify-content:flex-end; gap:22px; }
+.footer-header-contacts a { display:inline-flex; align-items:center; gap:8px; color:#d5e0eb; font-size:11px; white-space:nowrap; text-decoration:none; }
+.footer-header-contacts a:hover { color:#fff; }
+.footer-header-contacts svg { width:15px; height:15px; flex:0 0 15px; fill:none; stroke:#8dbbea; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.footer-main-nav { display:flex; align-items:center; justify-content:flex-end; gap:clamp(12px,1.65vw,25px); }
+.footer-main-nav a { color:#aebdcd; font-size:12px; font-weight:700; white-space:nowrap; text-decoration:none; transition:color .2s; }
+.footer-main-nav a:hover { color:#fff; }
+.footer-main-nav a:last-child { padding:8px 14px; border:1px solid rgba(98,165,255,.45); border-radius:30px; color:#fff; background:rgba(45,120,212,.12); }
+.footer-bottom { width:calc(100% + 5.263%); margin:0 -2.632% 0; padding:12px 2.632% 13px; border-top:1px solid var(--border); color:#9dafc0; font-size:11px; line-height:1.5; }
+@media (max-width:1100px) {
+    .footer-header-layout { gap:18px; }
+    .footer-header-left { gap:16px; }
+    .footer-logo { width:165px; }
+    .footer-header-location { padding-left:16px; }
+    .footer-header-contacts { gap:12px; }
+    .footer-header-contacts a { font-size:10px; }
+    .footer-main-nav { gap:12px; }
+    .footer-main-nav a { font-size:11px; }
+}
+@media (max-width:760px) {
+    .footer { padding:18px 18px 0; }
+    .footer-header-layout { min-height:0; flex-direction:column; align-items:stretch; gap:20px; padding-bottom:20px; }
+    .footer-header-left { align-items:center; gap:14px; }
+    .footer-logo { width:145px; }
+    .footer-header-location { padding-left:13px; max-width:220px; }
+    .footer-header-right { align-items:flex-start; gap:14px; }
+    .footer-header-contacts { flex-wrap:wrap; justify-content:flex-start; gap:10px 18px; }
+    .footer-header-contacts a { font-size:10px; }
+    .footer-main-nav { width:100%; justify-content:flex-start; flex-wrap:wrap; gap:10px 18px; }
+    .footer-main-nav a { font-size:11px; }
+    .footer-main-nav a:last-child { padding:6px 12px; }
+    .footer-bottom { width:calc(100% + 36px); margin:0 -18px; padding:11px 18px 12px; }
+}
+@media (max-width:420px) {
+    .footer-header-left { align-items:flex-start; flex-wrap:wrap; }
+    .footer-header-location { padding-left:11px; }
+    .footer-header-contacts { flex-direction:column; align-items:flex-start; }
+}
+
+
+/* REVISION 22 — Add more breathing room above and below the Contact page guidance section. */
+.contact-include { padding-top: 84px; padding-bottom: 84px; }
+@media (max-width: 760px) {
+  .contact-include { padding-top: 56px; padding-bottom: 56px; }
+}
+
+/* Revision 24 — Alternate content bands after the hero on every page. */
+:root { --section-tint: #f0f5fa; }
+
+main > section:nth-of-type(even):not(.page-hero, .final-cta, .industries-final-cta) {
+    background-color: var(--white);
+}
+main > section:nth-of-type(odd):not(.page-hero, .final-cta, .industries-final-cta) {
+    background-color: var(--section-tint);
+}
+
+/* Revision 27 — photographic closing sections */
+.home-final-cta { --scene: url("assets/home-cta.jpg"); }
+.solutions-final-cta { --scene: url("assets/solutions-cta.jpg"); }
+.technology-final-cta { --scene: url("assets/technology-cta.jpg"); }
+.industries-final-cta { --scene: url("assets/industries-cta.jpg"); }
+.about-final-cta { --scene: url("assets/about-cta.jpg"); }
+.contact-brand-statement { --scene: url("assets/contact-cta.jpg"); }
+.home-final-cta { --crop: 19%; }
+.about-final-cta { --crop: 26%; }
+main > section:is(.final-cta,.industries-final-cta):last-of-type {
+    min-height: max(370px, 24vw);
+    display: grid;
+    align-items: center;
+    grid-template-columns: 100%;
+    background: linear-gradient(90deg,#07111ff5, #07111fd9 43%, #07111f35 75%), var(--scene) 75% var(--crop,50%) / cover no-repeat #07111f;
+}
+@media(min-width: 901px) {
+    main > section:is(.final-cta,.industries-final-cta) .section-container > :is(h2,p) { max-width: 56%; }
+}
+@media(max-width: 900px) {
+    main > section:is(.final-cta,.industries-final-cta):last-of-type {
+        background-image: linear-gradient(90deg,#07111ff2,#07111fb8), var(--scene);
+    }
+    .home-final-cta .section-container { display:block; }
+}
+
+/* Keep the branded display and jacket in frame on narrow screens. */
+.solutions-hero .page-hero-image { object-position: 100% 24%; }
+.about-hero .page-hero-image { object-position: 93% 36%; }
+@media (max-width: 900px) {
+    main .page-hero:is(.solutions-hero,.about-hero,.industries-hero,.technology-hero,.contact-hero) {
+        --photo-height: clamp(245px, 62vw, 340px);
+        background: #07111f;
+        min-height: 0;
+        padding: calc(var(--photo-height) - 24px) 0 48px;
+    }
+    :is(.solutions-hero,.about-hero,.industries-hero,.technology-hero,.contact-hero) .page-hero-image { height: var(--photo-height); }
+    :is(.solutions-hero,.about-hero,.industries-hero,.technology-hero,.contact-hero) .page-hero-overlay {
+        height: var(--photo-height);
+        background: linear-gradient(transparent 60%, #07111f 100%);
+    }
+    :is(.solutions-hero,.about-hero,.industries-hero,.technology-hero,.contact-hero) .page-hero-content { padding-block: 0; }
+}
+@media (max-width: 600px) { .solutions-hero .page-hero-content h1 { text-wrap: balance; } }
+
+/* Keep the original logo and slogan together at the photograph's cover scale. */
+.uniform { position:absolute; inset:0; overflow:hidden; container-type:size; pointer-events:none; }
+.uniform > div { position:absolute; width:max(100cqw, 190.505cqh); aspect-ratio:1585/832; left:93%; top:36%; transform:translate(-93%,-36%); }
+.uniform img { position:absolute; width:8.6%; height:auto; left:80.8%; top:62%; transform:skewX(13deg) rotate(-2deg); opacity:.94; }
+.solutions-final-cta { position:relative; }
+.solutions-final-cta .uniform > div { width:max(100cqw,240.05cqh); aspect-ratio:1942/809; left:75%; top:50%; transform:translate(-75%,-50%); }
+.solutions-final-cta .uniform img { width:6.1%; left:61.9%; top:47.4%; transform:rotate(5deg) skewX(-9deg); opacity:.8; }
+.solutions-final-cta .section-container { position:relative; }
+@media(max-width:900px) {
+    .about-hero .uniform { height:var(--photo-height); }
+    .solutions-final-cta .uniform img { opacity:.32; }
+}
+:is(.industries-hero,.technology-hero,.contact-hero) .page-hero-image { object-position: 100% 30%; }
+
+/* Match the Contact photo's cover crop and the seam above the left pocket. */
+.contact-hero .uniform > div {
+    width: max(100cqw, 250.063cqh);
+    aspect-ratio: 1983 / 793;
+    left: 100%;
+    top: 30%;
+    transform: translate(-100%, -30%);
+}
+.contact-hero .uniform img {
+    width: 3.85%;
+    left: 67.68%;
+    top: 59%;
+    transform: rotate(-8deg) skewX(-4deg);
+    opacity: .92;
+}
+@media (max-width: 900px) {
+    .contact-hero .uniform { height: var(--photo-height); }
 }
