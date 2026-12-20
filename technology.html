@@ -1,225 +1,452 @@
 <!doctype html>
 <html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Propel Controls works with industrial automation technologies across electrical hardware, PLC and control platforms, HMI and SCADA, industrial networks, safety, drives, instrumentation and industrial data.">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Propel Controls works with industrial automation technologies across electrical hardware, PLC and control platforms, HMI and SCADA, industrial networks, safety, drives, instrumentation and industrial data."
+    />
     <title>Technology | Propel Controls</title>
-    <link rel="icon" href="assets/favicon.svg">
-    <link rel="stylesheet" href="style.css">
-    <style>
-
-/* Technology page only — matches the approved Solutions page design. */
-.technology-page .technology-hero .page-hero-content { max-width:1200px; padding-top:72px; padding-bottom:72px; }
-.technology-page .technology-hero .page-hero-content h1 { max-width:940px; font-size:clamp(36px,4.3vw,58px); line-height:1.08; margin-bottom:18px; }
-.technology-page .technology-hero .technology-hero-lead { margin:0 0 13px; max-width:760px; color:#fff; font-size:19px; line-height:1.55; }
-.technology-page .technology-hero .page-hero-content > p:not(.eyebrow) { max-width:760px; margin:0 0 13px; line-height:1.7; }
-.technology-page .technology-intro { padding:54px 0 58px; background:#fff; }
-.technology-page .technology-intro .split { align-items:start; }
-.technology-page .technology-intro .label { color:var(--blue); }
-.technology-page .technology-intro .split h2 { max-width:760px; color:var(--navy); }
-.technology-page .technology-intro .split p:not(.label) { max-width:800px; color:#496985; line-height:1.75; }
-.technology-page .technology-areas { background:#fff; color:var(--navy); padding:54px 0 62px; }
-.technology-page .technology-areas-heading { max-width:820px; margin:0 0 30px; }
-.technology-page .technology-areas-heading .eyebrow { color:var(--blue); margin:0 0 8px; }
-.technology-page .technology-areas-heading h2 { color:var(--navy); font-size:clamp(28px,3vw,36px); line-height:1.2; margin:0 0 12px; }
-.technology-page .technology-areas-heading > p:last-child { max-width:760px; color:#496985; margin:0; line-height:1.65; }
-.technology-page .technology-area-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:42px; border-top:1px solid #d5e1ec; }
-.technology-page .technology-area-item { min-width:0; border-bottom:1px solid #d5e1ec; color:var(--navy); }
-.technology-page .technology-area-item summary { min-height:122px; display:grid; grid-template-columns:42px minmax(0,1fr) 20px; align-items:center; gap:16px; padding:18px 4px; list-style:none; cursor:pointer; }
-.technology-page .technology-area-item summary::-webkit-details-marker { display:none; }
-.technology-page .technology-area-icon { width:42px; height:42px; display:flex; align-items:center; justify-content:center; color:var(--blue); }
-.technology-page .technology-area-icon svg { width:38px; height:38px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
-.technology-page .technology-area-summary-copy { display:flex; min-width:0; flex-direction:column; gap:4px; }
-.technology-page .technology-area-kicker { color:var(--blue); font-size:10px; line-height:1.4; font-weight:700; letter-spacing:.12em; }
-.technology-page .technology-area-summary-copy strong { color:var(--navy); font-size:16px; line-height:1.35; font-weight:700; }
-.technology-page .technology-area-toggle { width:20px; height:20px; position:relative; border:1px solid #c8d7e5; border-radius:50%; }
-.technology-page .technology-area-toggle::before,.technology-page .technology-area-toggle::after { content:""; position:absolute; left:5px; right:5px; top:9px; height:1.5px; background:var(--blue); }
-.technology-page .technology-area-toggle::after { transform:rotate(90deg); transition:transform .2s ease; }
-.technology-page .technology-area-item[open] .technology-area-toggle::after { transform:rotate(0); }
-.technology-page .technology-area-item[open] summary { padding-bottom:12px; }
-.technology-page .technology-area-item[open] .technology-area-summary-copy strong { color:var(--blue); }
-.technology-page .technology-area-detail { margin:0 0 22px 64px; padding:0 26px 0 0; animation:technologyReveal .18s ease-out; }
-.technology-page .technology-area-detail > p { margin:0 0 14px; color:#496985; font-size:13px; line-height:1.7; }
-.technology-page .technology-focus { padding-top:12px; border-top:1px solid #e1eaf2; }
-.technology-page .technology-focus > strong { display:block; color:var(--navy); font-size:12px; margin-bottom:6px; }
-.technology-page .technology-focus ul { margin:0; padding-left:17px; color:#496985; font-size:12px; line-height:1.6; }
-.technology-page .technology-focus li { margin:4px 0; }
-@keyframes technologyReveal { from {opacity:.4; transform:translateY(-3px)} to {opacity:1; transform:translateY(0)} }
-.technology-page .technology-brands { padding:54px 0 58px; background:#f5f8fb; }
-.technology-page .technology-brands .brands-header { align-items:start; }
-.technology-page .technology-brands .brands-header h2 { color:var(--navy); }
-.technology-page .technology-brands .brands-header > p { color:#496985; line-height:1.75; }
-.technology-page .technology-brands .brands-note { max-width:850px; color:#496985; line-height:1.7; }
-.technology-page .technology-final-cta { padding:54px 0 60px; background:linear-gradient(135deg,#081522,#0b1d30); }
-.technology-page .technology-final-cta h2 { max-width:850px; color:#fff; }
-.technology-page .technology-final-cta > .section-container > p:not(.eyebrow) { max-width:780px; line-height:1.75; }
-.technology-page .technology-final-cta .btn { margin-top:18px; }
-@media(max-width:900px) { .technology-page .technology-area-list { column-gap:24px; } .technology-page .technology-area-item summary { grid-template-columns:42px minmax(0,1fr) 20px; gap:12px; } .technology-page .technology-area-detail { margin-left:54px; } }
-@media(max-width:760px) { .technology-page .technology-hero .page-hero-content { padding-top:56px; padding-bottom:56px; } .technology-page .technology-area-list { grid-template-columns:1fr; } .technology-page .technology-area-item summary { min-height:108px; } .technology-page .technology-area-detail { margin-left:54px; padding-right:6px; } .technology-page .technology-intro,.technology-page .technology-areas,.technology-page .technology-brands { padding-top:38px; padding-bottom:44px; } .technology-page .technology-final-cta { padding:42px 0 46px; } }
-
-    
-@media (min-width:761px) {
-    .industries-page .industries-hero .page-hero-content,
-    .technology-page .technology-hero .page-hero-content,
-    .about-page .about-hero .page-hero-content,
-    .contact-page .contact-hero .page-hero-content {
-        width:95%;
-        max-width:none;
-        margin-left:auto;
-        margin-right:auto;
-        text-align:left;
-    }
-}
-
-</style>
-</head>
-<body>
-<header class="header">
-    <div class="header-left">
-        <a class="brand" href="index.html" aria-label="Propel Controls home"><img src="assets/LogoBlue.png" alt="Propel Controls logo"></a>
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Shared navigation. Edit components/header.html and run sync-layout.py. -->
+    <header class="header">
+      <div class="header-left">
+        <a class="brand" href="index.html" aria-label="Propel Controls home"
+          ><img src="assets/LogoBlue.png" alt="Propel Controls logo"
+        /></a>
         <div class="header-location" aria-label="Location and service coverage">
-            <span class="header-location-city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Melbourne, Victoria</span></span>
-            <span class="header-location-coverage">Delivering automation solutions across Australia.</span>
+          <span class="header-location-city"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.5" /></svg
+            ><span>Melbourne, Victoria</span></span
+          >
+          <span class="header-location-coverage">Delivering automation solutions across Australia.</span>
         </div>
-    </div>
-    <div class="header-right">
+      </div>
+      <div class="header-right">
         <div class="header-contacts" aria-label="Contact details">
-            <a href="tel:+61430093954" aria-label="Call Propel Controls +61 430 093 954"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><span>+61 430 093 954</span></a>
-            <a href="mailto:hello@propelcontrols.com.au" aria-label="Email Propel Controls hello@propelcontrols.com.au"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>hello@propelcontrols.com.au</span></a>
+          <a href="tel:+61430093954" aria-label="Call Propel Controls +61 430 093 954"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"
+              /></svg
+            ><span>+61 430 093 954</span></a
+          >
+          <a
+            href="mailto:hello@propelcontrols.com.au"
+            aria-label="Email Propel Controls hello@propelcontrols.com.au"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" /></svg
+            ><span>hello@propelcontrols.com.au</span></a
+          >
         </div>
-        <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="main-navigation"><span aria-hidden="true">☰</span></button>
+        <button
+          class="menu"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-navigation"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
         <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
-            <a href="index.html" data-page="index.html">Home</a>
-            <a href="solutions.html" data-page="solutions.html">Solutions</a>
-            <a href="industries.html" data-page="industries.html">Industries</a>
-            <a href="technology.html" data-page="technology.html" class="active" aria-current="page">Technology</a>
-            <a href="about.html" data-page="about.html">About</a>
-            <a href="contact.html" data-page="contact.html">Contact</a>
+          <a href="index.html" data-page="index.html">Home</a>
+          <a href="solutions.html" data-page="solutions.html">Solutions</a>
+          <a href="industries.html" data-page="industries.html">Industries</a>
+          <a href="technology.html" data-page="technology.html" class="active" aria-current="page">Technology</a>
+          <a href="about.html" data-page="about.html">About</a>
+          <a href="contact.html" data-page="contact.html">Contact</a>
         </nav>
-    </div>
-</header>
-<main class="technology-page">
+      </div>
+    </header>
+    <main class="technology-page">
 
-<section class="page-hero technology-hero">
-    <img src="assets/technology-hero.jpg" alt="SCADA screens showing process controls and trend data" class="page-hero-image">
-    <div class="page-hero-overlay"></div>
-    <div class="section-container page-hero-content">
-        <p class="eyebrow">TECHNOLOGY</p>
-        <h1>Industrial Automation<br><span>Technologies &amp; Platforms</span></h1>
-        <p class="technology-hero-lead"><strong>Connecting control systems, industrial equipment, networks, and operational data.</strong></p>
-        <p>We work with industrial automation technologies and platforms to develop, integrate and modernise reliable control systems, selecting the right solutions for compatibility, performance and long-term maintainability.</p>
-    </div>
-</section>
-
-<section class="intro-standard technology-intro">
-    <div class="section-container intro-layout">
-        <div class="intro-heading"><p class="eyebrow">OUR TECHNOLOGY</p><h2>Different Technologies. One Integrated System.</h2></div>
-        <div class="intro-copy">
-            <p>Modern industrial automation relies on multiple technologies working together, from electrical hardware and controllers to industrial networks, drives, safety systems, visualisation, and operational data.</p>
-            <p>We take a system-level approach, understanding how these technologies interact to support reliable operation, effective integration, and future system improvements.</p>
+      <!-- Hero -->
+      <section class="page-hero technology-hero">
+        <img
+          src="assets/technology-hero.jpg"
+          alt="SCADA screens showing process controls and trend data"
+          class="page-hero-image"
+        />
+        <div class="page-hero-overlay"></div>
+        <div class="section-container page-hero-content">
+          <p class="eyebrow">TECHNOLOGY</p>
+          <h1>Industrial Automation<br /><span>Technologies &amp; Platforms</span></h1>
+          <p class="technology-hero-lead">
+            <strong>Connecting control systems, industrial equipment, networks, and operational data.</strong>
+          </p>
+          <p>
+            We work with industrial automation technologies and platforms to develop, integrate and modernise
+            reliable control systems, selecting the right solutions for compatibility, performance and
+            long-term maintainability.
+          </p>
         </div>
-    </div>
-</section>
+      </section>
 
-<section class="technology-areas">
-    <div class="section-container">
-        <div class="technology-areas-heading">
+
+      <!-- Technology overview -->
+      <section class="intro-standard technology-intro">
+        <div class="section-container intro-layout">
+          <div class="intro-heading">
+            <p class="eyebrow">OUR TECHNOLOGY</p>
+            <h2>Different Technologies. One Integrated System.</h2>
+          </div>
+          <div class="intro-copy">
+            <p>
+              Modern industrial automation relies on multiple technologies working together, from electrical
+              hardware and controllers to industrial networks, drives, safety systems, visualisation, and
+              operational data.
+            </p>
+            <p>
+              We take a system-level approach, understanding how these technologies interact to support
+              reliable operation, effective integration, and future system improvements.
+            </p>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Expandable technology areas -->
+      <section class="technology-areas">
+        <div class="section-container">
+          <div class="technology-areas-heading">
             <p class="eyebrow">TECHNOLOGY AREAS</p>
             <h2>Technologies Behind Industrial Automation</h2>
-            <p>Our technical capabilities span the essential hardware, software, and communication technologies that support modern industrial automation.</p>
+            <p>
+              Our technical capabilities span the essential hardware, software, and communication technologies
+              that support modern industrial automation.
+            </p>
+          </div>
+          <div class="technology-area-list">
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <rect x="5" y="6" width="30" height="28" rx="2"></rect>
+                    <path d="M11 12h18M11 18h18M11 24h8M25 24h4M14 34v3M26 34v3"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">ELECTRICAL</span
+                  ><strong>Electrical &amp; Control Hardware</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Electrical and control technologies that connect automation systems with industrial
+                  machinery, field devices, and equipment.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>Industrial control panels and electrical components</li>
+                    <li>Motor starters, switching and protection devices</li>
+                    <li>Sensors, field devices and instrumentation interfaces</li>
+                    <li>PLC I/O modules and field wiring interfaces</li>
+                    <li>Control power, distribution and electrical protection</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <rect x="4" y="6" width="32" height="28" rx="2"></rect>
+                    <path d="M10 12h8v7h-8zM22 12h8v7h-8zM10 24h20M14 29h12"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">AUTOMATION</span
+                  ><strong>PLC &amp; Control Platforms</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Industrial controllers, engineering environments, and control architectures used across
+                  machinery, production systems, and industrial processes.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>PLC and PAC control platforms</li>
+                    <li>Programming and engineering environments</li>
+                    <li>Distributed and remote I/O systems</li>
+                    <li>Machine sequencing and process control architectures</li>
+                    <li>Modern and legacy controller technologies</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <rect x="4" y="5" width="32" height="25" rx="2"></rect>
+                    <path d="M15 36h10M20 30v6M10 23l6-6 5 3 8-9M25 11h4v4"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">VISUALISATION</span
+                  ><strong>HMI &amp; SCADA Platforms</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Operator interface and supervisory control technologies that provide visibility, monitoring,
+                  and interaction with industrial systems.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>Industrial HMI panels and operator interfaces</li>
+                    <li>SCADA software and supervisory control platforms</li>
+                    <li>Process visualisation and equipment monitoring</li>
+                    <li>Alarm, event and diagnostic systems</li>
+                    <li>Data trending, historian and reporting interfaces</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <circle cx="20" cy="20" r="5"></circle>
+                    <rect x="4" y="4" width="9" height="9" rx="1"></rect>
+                    <rect x="27" y="4" width="9" height="9" rx="1"></rect>
+                    <rect x="4" y="27" width="9" height="9" rx="1"></rect>
+                    <rect x="27" y="27" width="9" height="9" rx="1"></rect>
+                    <path d="M13 9h7v6M27 9h-7v6M13 31h7v-6M27 31h-7v-6"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">INDUSTRIAL COMMUNICATIONS</span
+                  ><strong>Industrial Networks &amp; Protocols</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Industrial communication technologies that connect controllers, field devices, drives, and
+                  equipment across automated systems.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>PROFINET and PROFIBUS</li>
+                    <li>EtherNet/IP and industrial Ethernet</li>
+                    <li>AS-Interface (AS-i) and fieldbus technologies</li>
+                    <li>Industrial communication gateways and interfaces</li>
+                    <li>Network infrastructure, configuration and diagnostics</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <path d="M20 3 34 9v10c0 9-6 15-14 19C12 34 6 28 6 19V9z"></path>
+                    <path d="m13 20 5 5 10-11"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">MACHINE SAFETY</span
+                  ><strong>Industrial Safety Technologies</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Safety-related control technologies used to implement and monitor machine safety functions
+                  in industrial automation systems.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>Safety PLCs and safety controllers</li>
+                    <li>Safety-rated I/O and communication protocols</li>
+                    <li>Emergency stop and safety interlock devices</li>
+                    <li>Safety sensors, light curtains and protective devices</li>
+                    <li>Safety monitoring, diagnostics and functional verification</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <circle cx="20" cy="20" r="13"></circle>
+                    <path d="M20 7v13l9 5M20 2v5M20 33v5M2 20h5M33 20h5"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">PRECISION</span
+                  ><strong>Drives &amp; Motion Control</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Motor control and motion technologies used to support accurate, coordinated, and reliable
+                  operation of industrial machinery.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>Variable frequency drives (VFDs) and motor control</li>
+                    <li>Servo drives and servo motor technologies</li>
+                    <li>Motion controllers and positioning systems</li>
+                    <li>Encoders, feedback and position sensing devices</li>
+                    <li>Drive communication interfaces and diagnostics</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <circle cx="20" cy="20" r="12"></circle>
+                    <path d="M20 8v12l8 5M20 2v4M20 34v4M2 20h6M32 20h6"></path>
+                    <path d="M10 10 7 7M30 10l3-3"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">MEASUREMENT &amp; CONTROL</span
+                  ><strong>Instrumentation &amp; Process Control</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Measurement and process control technologies used to monitor and regulate industrial
+                  processes for consistent and reliable operation.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>Industrial sensors and process transmitters</li>
+                    <li>Pressure, temperature, flow and level measurement</li>
+                    <li>Analogue and digital instrumentation interfaces</li>
+                    <li>PID and closed-loop process control</li>
+                    <li>Control valves, actuators and process feedback</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+            <details class="technology-area-item">
+              <summary>
+                <span aria-hidden="true" class="technology-area-icon"
+                  ><svg viewBox="0 0 40 40">
+                    <rect x="5" y="6" width="30" height="28" rx="2"></rect>
+                    <path d="M11 27v-6M18 27V13M25 27v-9M10 30h20M11 11h5"></path></svg></span
+                ><span class="technology-area-summary-copy"
+                  ><span class="technology-area-kicker">ANALYTICS</span
+                  ><strong>Industrial Data &amp; Diagnostics</strong></span
+                ><span aria-hidden="true" class="technology-area-toggle"></span>
+              </summary>
+              <div class="technology-area-detail">
+                <p>
+                  Technologies that collect, process, and analyse operational information to improve system
+                  visibility, troubleshooting, and performance monitoring.
+                </p>
+                <div class="technology-focus">
+                  <strong>Technology Focus</strong>
+                  <ul>
+                    <li>Industrial data acquisition and logging</li>
+                    <li>Equipment performance monitoring and trends</li>
+                    <li>Alarm, event and fault data analysis</li>
+                    <li>Python-based data processing and analysis</li>
+                    <li>Operational reporting and diagnostic insights</li>
+                  </ul>
+                </div>
+              </div>
+            </details>
+          </div>
         </div>
-        <div class="technology-area-list">
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><rect x="5" y="6" width="30" height="28" rx="2"></rect><path d="M11 12h18M11 18h18M11 24h8M25 24h4M14 34v3M26 34v3"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">ELECTRICAL</span><strong>Electrical &amp; Control Hardware</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Electrical and control technologies that connect automation systems with industrial machinery, field devices, and equipment.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>Industrial control panels and electrical components</li><li>Motor starters, switching and protection devices</li><li>Sensors, field devices and instrumentation interfaces</li><li>PLC I/O modules and field wiring interfaces</li><li>Control power, distribution and electrical protection</li></ul></div></div>
-</details>
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><rect x="4" y="6" width="32" height="28" rx="2"></rect><path d="M10 12h8v7h-8zM22 12h8v7h-8zM10 24h20M14 29h12"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">AUTOMATION</span><strong>PLC &amp; Control Platforms</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Industrial controllers, engineering environments, and control architectures used across machinery, production systems, and industrial processes.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>PLC and PAC control platforms</li><li>Programming and engineering environments</li><li>Distributed and remote I/O systems</li><li>Machine sequencing and process control architectures</li><li>Modern and legacy controller technologies</li></ul></div></div>
-</details>
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><rect x="4" y="5" width="32" height="25" rx="2"></rect><path d="M15 36h10M20 30v6M10 23l6-6 5 3 8-9M25 11h4v4"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">VISUALISATION</span><strong>HMI &amp; SCADA Platforms</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Operator interface and supervisory control technologies that provide visibility, monitoring, and interaction with industrial systems.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>Industrial HMI panels and operator interfaces</li><li>SCADA software and supervisory control platforms</li><li>Process visualisation and equipment monitoring</li><li>Alarm, event and diagnostic systems</li><li>Data trending, historian and reporting interfaces</li></ul></div></div>
-</details>
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="5"></circle><rect x="4" y="4" width="9" height="9" rx="1"></rect><rect x="27" y="4" width="9" height="9" rx="1"></rect><rect x="4" y="27" width="9" height="9" rx="1"></rect><rect x="27" y="27" width="9" height="9" rx="1"></rect><path d="M13 9h7v6M27 9h-7v6M13 31h7v-6M27 31h-7v-6"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">INDUSTRIAL COMMUNICATIONS</span><strong>Industrial Networks &amp; Protocols</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Industrial communication technologies that connect controllers, field devices, drives, and equipment across automated systems.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>PROFINET and PROFIBUS</li><li>EtherNet/IP and industrial Ethernet</li><li>AS-Interface (AS-i) and fieldbus technologies</li><li>Industrial communication gateways and interfaces</li><li>Network infrastructure, configuration and diagnostics</li></ul></div></div>
-</details>
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><path d="M20 3 34 9v10c0 9-6 15-14 19C12 34 6 28 6 19V9z"></path><path d="m13 20 5 5 10-11"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">MACHINE SAFETY</span><strong>Industrial Safety Technologies</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Safety-related control technologies used to implement and monitor machine safety functions in industrial automation systems.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>Safety PLCs and safety controllers</li><li>Safety-rated I/O and communication protocols</li><li>Emergency stop and safety interlock devices</li><li>Safety sensors, light curtains and protective devices</li><li>Safety monitoring, diagnostics and functional verification</li></ul></div></div>
-</details>
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13"></circle><path d="M20 7v13l9 5M20 2v5M20 33v5M2 20h5M33 20h5"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">PRECISION</span><strong>Drives &amp; Motion Control</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Motor control and motion technologies used to support accurate, coordinated, and reliable operation of industrial machinery.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>Variable frequency drives (VFDs) and motor control</li><li>Servo drives and servo motor technologies</li><li>Motion controllers and positioning systems</li><li>Encoders, feedback and position sensing devices</li><li>Drive communication interfaces and diagnostics</li></ul></div></div>
-</details>
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="12"></circle><path d="M20 8v12l8 5M20 2v4M20 34v4M2 20h6M32 20h6"></path><path d="M10 10 7 7M30 10l3-3"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">MEASUREMENT &amp; CONTROL</span><strong>Instrumentation &amp; Process Control</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Measurement and process control technologies used to monitor and regulate industrial processes for consistent and reliable operation.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>Industrial sensors and process transmitters</li><li>Pressure, temperature, flow and level measurement</li><li>Analogue and digital instrumentation interfaces</li><li>PID and closed-loop process control</li><li>Control valves, actuators and process feedback</li></ul></div></div>
-</details>
-<details class="technology-area-item">
-<summary><span aria-hidden="true" class="technology-area-icon"><svg viewBox="0 0 40 40"><rect x="5" y="6" width="30" height="28" rx="2"></rect><path d="M11 27v-6M18 27V13M25 27v-9M10 30h20M11 11h5"></path></svg></span><span class="technology-area-summary-copy"><span class="technology-area-kicker">ANALYTICS</span><strong>Industrial Data &amp; Diagnostics</strong></span><span aria-hidden="true" class="technology-area-toggle"></span></summary>
-<div class="technology-area-detail"><p>Technologies that collect, process, and analyse operational information to improve system visibility, troubleshooting, and performance monitoring.</p><div class="technology-focus"><strong>Technology Focus</strong><ul><li>Industrial data acquisition and logging</li><li>Equipment performance monitoring and trends</li><li>Alarm, event and fault data analysis</li><li>Python-based data processing and analysis</li><li>Operational reporting and diagnostic insights</li></ul></div></div>
-</details>
-        </div>
-    </div>
-</section>
+      </section>
 
-<section class="technology-brands">
-    <div class="section-container">
-        <div class="brands-header">
+
+      <!-- Platforms and brands -->
+      <section class="technology-brands">
+        <div class="section-container">
+          <div class="brands-header">
             <div>
-                <p class="eyebrow">PLATFORMS &amp; BRANDS</p>
-                <h2 class="shared-promo-heading">Familiar With <span>What You Already Have.</span></h2>
+              <p class="eyebrow">PLATFORMS &amp; BRANDS</p>
+              <h2 class="shared-promo-heading">Familiar With <span>What You Already Have.</span></h2>
             </div>
-            <p>Industrial facilities often use automation equipment from different manufacturers and generations of technology.</p>
+            <p>
+              Industrial facilities often use automation equipment from different manufacturers and
+              generations of technology.
+            </p>
+          </div>
+          <p class="brands-note">
+            Propel Controls works across established automation platforms, supporting new system development,
+            existing equipment upgrades, and integration between different technologies.
+          </p>
+          <p class="brands-note">
+            We focus on selecting and integrating suitable technologies while maintaining compatibility,
+            reliability, and long-term maintainability.
+          </p>
+          <div class="brands-image">
+            <img src="assets/automation-brands.jpg" alt="Automation platforms and brands" />
+          </div>
         </div>
-        <p class="brands-note">Propel Controls works across established automation platforms, supporting new system development, existing equipment upgrades, and integration between different technologies.</p>
-        <p class="brands-note">We focus on selecting and integrating suitable technologies while maintaining compatibility, reliability, and long-term maintainability.</p>
-        <div class="brands-image">
-            <img src="assets/automation-brands.jpg" alt="Automation platforms and brands">
+      </section>
+
+
+      <!-- Project enquiry -->
+      <section class="final-cta technology-final-cta">
+        <div class="section-container">
+          <p class="eyebrow">YOUR SYSTEM</p>
+          <h2 class="shared-promo-heading">Working With a Particular Automation Platform?</h2>
+          <p>
+            Whether you're developing a new automation system, integrating equipment from different
+            manufacturers, or upgrading existing control technology, Propel Controls can help.
+          </p>
+          <p><strong>Tell us about your equipment, platform, or technical challenge.</strong></p>
+          <a class="btn primary" href="contact.html">Discuss your system →</a>
         </div>
-    </div>
-</section>
-
-<section class="final-cta technology-final-cta">
-    <div class="section-container">
-        <p class="eyebrow">YOUR SYSTEM</p>
-        <h2 class="shared-promo-heading">Working With a Particular Automation Platform?</h2>
-        <p>Whether you're developing a new automation system, integrating equipment from different manufacturers, or upgrading existing control technology, Propel Controls can help.</p>
-        <p><strong>Tell us about your equipment, platform, or technical challenge.</strong></p>
-        <a class="btn primary" href="contact.html">Discuss your system →</a>
-    </div>
-</section>
-
-</main>
-<footer class="footer">
-    <div class="footer-header-layout">
+      </section>
+    </main>
+    <!-- Shared footer. Edit components/footer.html and run sync-layout.py. -->
+    <footer class="footer">
+      <div class="footer-header-layout">
         <div class="footer-header-left">
-            <a class="footer-brand-link" href="index.html" aria-label="Propel Controls home"><img src="assets/LogoBlue.png" alt="Propel Controls logo" class="footer-logo"></a>
-            <div class="footer-header-location" aria-label="Location and service coverage">
-                <span class="footer-location-city"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Melbourne, Victoria</span></span>
-                <span class="footer-location-coverage">Delivering automation solutions across Australia.</span>
-            </div>
+          <a class="footer-brand-link" href="index.html" aria-label="Propel Controls home"
+            ><img src="assets/LogoBlue.png" alt="Propel Controls logo" class="footer-logo"
+          /></a>
+          <div class="footer-header-location" aria-label="Location and service coverage">
+            <span class="footer-location-city"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+                <circle cx="12" cy="10" r="2.5" /></svg
+              ><span>Melbourne, Victoria</span></span
+            >
+            <span class="footer-location-coverage">Delivering automation solutions across Australia.</span>
+          </div>
         </div>
         <div class="footer-header-right">
-            <div class="footer-header-contacts" aria-label="Contact details">
-                <a href="tel:+61430093954" aria-label="Call Propel Controls +61 430 093 954"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><span>+61 430 093 954</span></a>
-                <a href="mailto:hello@propelcontrols.com.au" aria-label="Email Propel Controls hello@propelcontrols.com.au"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>hello@propelcontrols.com.au</span></a>
-            </div>
-            <nav class="footer-main-nav" aria-label="Footer navigation">
-                <a href="index.html">Home</a>
-                <a href="solutions.html">Solutions</a>
-                <a href="industries.html">Industries</a>
-                <a href="technology.html">Technology</a>
-                <a href="about.html">About</a>
-                <a href="contact.html">Contact</a>
-            </nav>
+          <div class="footer-header-contacts" aria-label="Contact details">
+            <a href="tel:+61430093954" aria-label="Call Propel Controls +61 430 093 954"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"
+                /></svg
+              ><span>+61 430 093 954</span></a
+            >
+            <a
+              href="mailto:hello@propelcontrols.com.au"
+              aria-label="Email Propel Controls hello@propelcontrols.com.au"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" /></svg
+              ><span>hello@propelcontrols.com.au</span></a
+            >
+          </div>
+          <nav class="footer-main-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="industries.html">Industries</a>
+            <a href="technology.html">Technology</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </nav>
         </div>
-    </div>
-    <div class="footer-bottom">© 2026 Propel Controls. All rights reserved.</div>
-</footer>
-<script src="script.js"></script>
-</body>
+      </div>
+      <div class="footer-bottom">© 2026 Propel Controls. All rights reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>

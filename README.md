@@ -1,24 +1,38 @@
-# Propel Controls Website
+# Propel Controls website
 
-A complete static website for Propel Controls.
+Open `index.html` in a browser or run `Preview-Website.bat` on Windows. The six pages are static HTML. No build step or package installation is needed to view or publish them.
 
-## Included
+## Where to edit
 
-- Home page
-- Solutions page with six solution cards
-- Industries page
-- About page
-- Contact page
-- Responsive CSS
-- Mobile navigation
-- SVG logo and favicon
-- Abstract automation network visual
-- Contact form that opens an email draft
+| Change | Location |
+| --- | --- |
+| Page content | Edit the relevant HTML file in the root folder. Home is `index.html`. Section comments identify each content block. |
+| Colours and spacing | Start with `:root` at the top of `style.css`. |
+| Buttons, navigation and hero images | CSS sections 01–03 |
+| Introductions and individual page layouts | CSS sections 04–10 |
+| Closing images, uniform logos and footer | CSS sections 11–13 |
+| Alternating backgrounds | CSS section 14 |
+| Mobile menu and Escape key | `script.js` |
+| Images and logo artwork | `assets/` |
+
+## Shared styles
+
+Use `--section-tint` for the pale background and `--body-ink` for secondary text. The desktop container uses `--content-width`. Small screens use `--mobile-gutter`. The common title sizes are `--hero-title-size` and `--section-title-size`. Some pages have specific sizes for longer headings.
+
+Keep the hero as the first section of `main` and the photographic call to action last. Add content sections between them as direct children of `main`. Their backgrounds alternate automatically. Use the existing `section-container` class to align content. Edit the relevant CSS section in place to keep related desktop and mobile rules together.
+
+To change a hero photo, update the image source and alternative text in its HTML page. To change a closing photo, find the page's `--scene` in section 11. Section 12 places the original logo and slogan over uniforms. If a photo changes, check the placement at desktop and mobile widths. Keep control displays unbranded.
+
+## Shared navigation and footer
+
+1. Edit `components/header.html` or `components/footer.html`. Keep the navigation's `data-page` attributes and the footer's `YEAR_PLACEHOLDER`.
+2. From this directory run `python3 sync-layout.py` on macOS or Linux, or `py -3 sync-layout.py` on Windows. The Windows shortcut `build-site.ps1` runs the same script. Python 3.8 or newer is sufficient.
+3. Review the changed HTML pages and include them with the templates when publishing.
+
+The script refreshes only the header and footer, marks the current page and fills in the year. It leaves each page's main content intact. For a phone or email change, also update the direct contact block in `contact.html`.
 
 ## Before publishing
 
-1. Change `hello@propelcontrols.com.au` in `script.js` to your real email address.
-2. Review all wording so it accurately reflects your current services and experience.
-3. Add genuine project photos/case studies only when available.
-4. Upload the contents of this folder to a GitHub repository.
-5. Enable GitHub Pages from the repository settings.
+- Check the navigation, hero crops and closing banners in a wide window and at phone width. Open the expandable items on Solutions and Technology.
+- The enquiry form in `contact.html` has a placeholder action. It does not deliver enquiries. Configure a form service or server endpoint and test delivery before relying on it. The direct email and telephone links work independently.
+- Keep `CNAME` for the GitHub Pages custom domain. Publish the files at the site root with their existing paths and filename capitalisation. Use Git history for earlier versions.
