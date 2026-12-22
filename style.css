@@ -5,7 +5,7 @@
   --navy: #07111f;
   --navy-light: #0b1929;
   --navy-mid: #0e2135;
-  --blue: #2d78d4;
+  --blue: #2467b5;
   --blue-light: #62a5ff;
   --white: #ffffff;
   --text: #dce6f0;
@@ -27,6 +27,7 @@
   box-sizing: border-box;
 }
 html {
+  scroll-padding-top: var(--header-offset, 116px);
   scroll-behavior: smooth;
 }
 body {
@@ -961,13 +962,13 @@ h1 {
 
 /* 05 — Home */
 .text-link {
-  color: var(--blue-light);
+  color: var(--blue);
   font-size: 14px;
   font-weight: 700;
   white-space: nowrap;
 }
 .text-link:hover {
-  color: var(--white);
+  color: var(--navy); text-decoration: underline;
 }
 .home-final-approach {
   padding: 32px 0;
@@ -3052,4 +3053,13 @@ main > section:nth-of-type(odd):not(.page-hero, .final-cta, .industries-final-ct
   .technology-page .technology-area-detail {
     animation: none;
   }
+}
+
+/* Keep enquiry controls legible and within reach on phones. */
+.contact-page .contact-form :is(input, select, textarea) { font-size: 16px; }
+@media (max-width: 760px) {
+  .contact-page .contact-form { grid-row: 1; min-width: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

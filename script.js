@@ -22,3 +22,22 @@ if (toggle && navigation) {
     }
   });
 }
+
+// Keep in-page links clear of the sticky header as the layout changes.
+const header = document.querySelector(".header");
+if (header && "ResizeObserver" in window) {
+  new ResizeObserver(() => {
+    document.documentElement.style.setProperty("--header-offset", (header.offsetHeight + 12) + "px");
+  }).observe(header);
+}
+
+// Open the relevant service when arriving from a Home capability card.
+function revealService() {
+  const service = document.getElementById(location.hash.slice(1));
+  if (service?.matches("details.solution-item")) {
+    service.open = true;
+    service.scrollIntoView();
+  }
+}
+window.addEventListener("hashchange", revealService);
+window.addEventListener("load", revealService);

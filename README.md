@@ -34,5 +34,5 @@ The script refreshes only the header and footer, marks the current page and fill
 ## Before publishing
 
 - Check the navigation, hero crops and closing banners in a wide window and at phone width. Open the expandable items on Solutions and Technology.
-- The enquiry form in `contact.html` has a placeholder action. It does not deliver enquiries. Configure a form service or server endpoint and test delivery before relying on it. The direct email and telephone links work independently.
+- The contact form posts directly to Formspree. Use a hosted test page for delivery checks. Submitting a valid enquiry sends real data.
 - Keep `CNAME` for the GitHub Pages custom domain. Publish the files at the site root with their existing paths and filename capitalisation. Use Git history for earlier versions.
