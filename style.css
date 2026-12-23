@@ -751,24 +751,6 @@ h1 {
 .about-hero .page-hero-image {
   object-position: 93% 36%;
 }
-@media (max-width: 900px) {
-  main .page-hero:not(.home-page-hero) {
-    --photo-height: clamp(245px, 62vw, 340px);
-    background: var(--navy);
-    min-height: 0;
-    padding: calc(var(--photo-height) - 24px) 0 48px;
-  }
-  .page-hero:not(.home-page-hero) .page-hero-image {
-    height: var(--photo-height);
-  }
-  .page-hero:not(.home-page-hero) .page-hero-overlay {
-    height: var(--photo-height);
-    background: linear-gradient(transparent 60%, var(--navy) 100%);
-  }
-  .page-hero:not(.home-page-hero) .page-hero-content {
-    padding-block: 0;
-  }
-}
 @media (max-width: 600px) {
   .solutions-hero .page-hero-content h1 {
     text-wrap: balance;
@@ -865,6 +847,102 @@ h1 {
   color: var(--white);
   font-size: 19px;
   line-height: 1.55;
+}
+
+/* Small screens — keep the desktop photo-and-text composition.
+   The photo and uniform logo layer follow the content-driven hero height. */
+@media (max-width: 900px) {
+  main > .page-hero {
+    min-height: clamp(360px, 52vw, 450px);
+    padding: 0;
+    align-items: center;
+  }
+  main > .page-hero .page-hero-image,
+  main > .page-hero .page-hero-overlay,
+  main > .page-hero .uniform {
+    height: 100%;
+  }
+  main > .page-hero .page-hero-overlay {
+    background: linear-gradient(105deg, rgba(7, 17, 31, .90), rgba(7, 17, 31, .78) 60%, rgba(7, 17, 31, .73));
+  }
+  main > .page-hero .section-container.page-hero-content {
+    padding-block: 38px;
+    min-width: 0;
+    text-align: left;
+  }
+}
+
+@media (max-width: 760px) {
+  main > .page-hero {
+    min-height: 0;
+  }
+  main > .page-hero .section-container.page-hero-content {
+    padding-block: 32px;
+  }
+  main > .page-hero .section-container.page-hero-content > .eyebrow {
+    display: flex;
+    font-size: 10px;
+    line-height: 1.45;
+    letter-spacing: .14em;
+    margin: 0 0 10px;
+  }
+  main > .page-hero .section-container.page-hero-content > .eyebrow::before {
+    flex: 0 0 20px;
+  }
+  main > .page-hero .section-container.page-hero-content h1 {
+    max-width: 100%;
+    font-size: clamp(29px, 8.5vw, 44px);
+    line-height: 1.12;
+    letter-spacing: -.04em;
+    margin: 0 0 14px;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+  }
+  main > .page-hero .page-hero-content h1 > span {
+    color: #86baff;
+  }
+  main > .home-page-hero .page-hero-content h1 > span {
+    color: var(--white);
+  }
+  main > .page-hero .section-container.page-hero-content > p:not(.eyebrow) {
+    max-width: 100%;
+    margin: 0 0 10px;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  main > .page-hero .section-container.page-hero-content > p[class$="-hero-lead"] {
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--white);
+  }
+  main > .page-hero .section-container.page-hero-content > p:last-child {
+    margin-bottom: 0;
+  }
+  main > .page-hero .hero-service-heading {
+    font-size: 20px;
+    line-height: 1.25;
+    margin: 0 0 10px;
+  }
+  main > .page-hero .actions {
+    margin-top: 18px;
+    gap: 8px;
+  }
+  main > .page-hero .btn {
+    min-height: 44px;
+    padding: 9px 16px;
+    font-size: 13px;
+    text-align: center;
+  }
+  main > .page-hero .page-hero-content > .btn {
+    margin-top: 7px;
+  }
+}
+
+/* Phone CTA buttons share a row only when their labels fit. */
+@media (max-width: 380px) {
+  main > .page-hero .actions .btn {
+    flex: 1 1 auto;
+  }
 }
 
 /* 04 — Introductions */
@@ -1446,6 +1524,38 @@ h1 {
   }
   .home-final-process {
     gap: 12px;
+  }
+}
+
+/* Borderless process grid on the stacked layout. The desktop divider is retained. */
+@media (max-width: 900px) {
+  .home-final-approach-grid {
+    gap: 18px;
+  }
+  .home-final-process-wrap,
+  .home-final-process,
+  .home-final-process article {
+    border: 0;
+    box-shadow: none;
+  }
+  .home-final-process {
+    display: grid;
+    padding: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 18px;
+  }
+  .home-final-process article {
+    padding: 0;
+  }
+  .home-final-process-icon {
+    margin-bottom: 8px;
+  }
+  .home-final-process h3 {
+    font-size: 16px;
+  }
+  .home-final-process p {
+    font-size: 13px;
+    line-height: 1.5;
   }
 }
 
@@ -2729,9 +2839,6 @@ main > section:is(.final-cta, .industries-final-cta):last-of-type {
   opacity: 0.8;
 }
 @media (max-width: 900px) {
-  .about-hero .uniform {
-    height: var(--photo-height);
-  }
   .solutions-final-cta .uniform img {
     opacity: 0.32;
   }
@@ -2749,11 +2856,6 @@ main > section:is(.final-cta, .industries-final-cta):last-of-type {
   top: 59%;
   transform: rotate(-8deg) skewX(-4deg);
   opacity: 0.92;
-}
-@media (max-width: 900px) {
-  .contact-hero .uniform {
-    height: var(--photo-height);
-  }
 }
 
 /* 13 — Footer */
@@ -3022,6 +3124,165 @@ main > section:is(.final-cta, .industries-final-cta):last-of-type {
   .footer-header-contacts {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* Shared phone header and footer — matching brand and contact rows.
+   Navigation remains a menu in the sticky header and a visible grid in the footer. */
+@media (max-width: 760px) {
+  :root {
+    --mobile-brand-width: clamp(108px, 31vw, 132px);
+    --mobile-brand-gap: 10px;
+    --mobile-location-max: 180px;
+    --mobile-chrome-padding: 16px;
+  }
+  .header {
+    display: block;
+    min-height: 0;
+    padding: 9px var(--mobile-chrome-padding) 8px;
+  }
+  .footer {
+    padding: 12px var(--mobile-chrome-padding) 0;
+  }
+  .header-left,
+  .footer-header-left {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: var(--mobile-brand-gap);
+    max-width: calc(100% - 44px);
+    min-width: 0;
+  }
+  .header .brand img,
+  .footer .footer-logo {
+    width: var(--mobile-brand-width);
+    height: auto;
+  }
+  .header-location,
+  .footer-header-location {
+    flex: 1 1 auto;
+    max-width: var(--mobile-location-max);
+    min-width: 0;
+    padding-left: var(--mobile-brand-gap);
+    border-left: 1px solid rgba(255, 255, 255, .18);
+    gap: 3px;
+  }
+  .header-location-city,
+  .footer-location-city {
+    font-size: 11px;
+    line-height: 1.3;
+    white-space: normal;
+    gap: 5px;
+  }
+  .header-location-city svg,
+  .footer-location-city svg {
+    width: 13px;
+    height: 13px;
+    flex: 0 0 13px;
+  }
+  .header-location-coverage,
+  .footer-location-coverage {
+    font-size: 10px;
+    line-height: 1.35;
+  }
+  .header-right {
+    display: block;
+  }
+  .header-contacts,
+  .footer-header-contacts {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px 14px;
+  }
+  .header-contacts {
+    margin-top: 7px;
+  }
+  .header-contacts a,
+  .footer-header-contacts a {
+    gap: 6px;
+    font-size: 11px;
+    line-height: 1.45;
+    min-height: 22px;
+    max-width: 100%;
+  }
+  .header-contacts a:last-child span,
+  .footer-header-contacts a:last-child span {
+    max-width: none;
+    overflow: visible;
+    text-overflow: clip;
+    overflow-wrap: anywhere;
+    white-space: normal;
+  }
+  .header-contacts svg,
+  .footer-header-contacts svg {
+    width: 13px;
+    height: 13px;
+    flex: 0 0 13px;
+  }
+  .header .menu {
+    top: 7px;
+    right: 10px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+  }
+  .header .main-nav {
+    max-height: calc(100vh - var(--header-offset, 100px));
+    max-height: calc(100dvh - var(--header-offset, 100px));
+    overflow-y: auto;
+  }
+  .footer-header-layout {
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 7px;
+    padding-bottom: 10px;
+  }
+  .footer-header-right {
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+  }
+  .footer-main-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3px 8px;
+    width: 100%;
+  }
+  .footer-main-nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    min-height: 40px;
+    padding: 6px 4px;
+    text-align: center;
+  }
+  .footer-main-nav a:last-child {
+    padding: 6px 4px;
+  }
+  .footer-main-nav a:focus-visible,
+  .footer-header-contacts a:focus-visible,
+  .header-contacts a:focus-visible {
+    outline: 2px solid var(--blue-light);
+    outline-offset: 2px;
+  }
+  .footer-bottom {
+    width: auto;
+    margin-inline: calc(-1 * var(--mobile-chrome-padding));
+    padding: 10px var(--mobile-chrome-padding) 12px;
+    text-align: left;
+  }
+
+  /* Shorter introductory sections; retain the approved Contact guidance spacing. */
+  .intro-standard:not(.contact-include),
+  .technology-page .technology-intro,
+  .about-page .about-intro {
+    padding-block: 30px;
   }
 }
 
