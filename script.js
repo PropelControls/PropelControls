@@ -31,10 +31,36 @@ if (header && "ResizeObserver" in window) {
   }).observe(header);
 }
 
+// Allow one expanded card at a time on Solutions and Technology.
+const solutionPanels = document.querySelectorAll("details.solution-item");
+const technologyPanels = document.querySelectorAll("details.technology-area-item");
+
+function closeOtherPanels(panels, current) {
+  for (const panel of panels) {
+    if (panel !== current && panel.open) panel.open = false;
+  }
+}
+
+function setupAccordion(panels, name) {
+  for (const panel of panels) {
+    // Native grouping uses the existing details/summary controls.
+    panel.setAttribute("name", name);
+
+    // Fallback for browsers that do not support named details groups.
+    panel.addEventListener("toggle", () => {
+      if (panel.open) closeOtherPanels(panels, panel);
+    });
+  }
+}
+
+setupAccordion(solutionPanels, "propel-solutions");
+setupAccordion(technologyPanels, "propel-technology");
+
 // Open the relevant service when arriving from a Home capability card.
 function revealService() {
   const service = document.getElementById(location.hash.slice(1));
   if (service?.matches("details.solution-item")) {
+    closeOtherPanels(solutionPanels, service);
     service.open = true;
     service.scrollIntoView();
   }
