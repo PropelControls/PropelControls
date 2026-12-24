@@ -1,6 +1,6 @@
 # Propel Controls website
 
-Open `index.html` in a browser or run `Preview-Website.bat` on Windows. The six pages are static HTML. No build step or package installation is needed to view or publish them.
+The six pages are static HTML. No build or package installation is required to publish them. For local preview, run `python3 -m http.server 8000` (macOS/Linux) or `py -3 -m http.server 8000` (Windows) from the repository root, then open `http://localhost:8000/`. Use a local web server so root-relative Home and logo links work correctly.
 
 ## Where to edit
 

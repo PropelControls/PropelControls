@@ -1,8 +1,0 @@
-REVISION 10 — SEPARATE PROCESS TRANSITION ARROWS
-
-- Removed the arrow pseudo-elements attached to each process article.
-- Added dedicated arrow elements between Understand, Improve, Integrate and Advance.
-- Desktop/tablet: arrows sit in their own grid columns, visually separate from the process icons.
-- Mobile: process becomes a vertical sequence with downward transition arrows.
-- Existing process icons, wording, colours, assets and all other pages are unchanged.
-- Revision 9 source archive remains untouched.
