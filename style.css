@@ -2707,22 +2707,22 @@ main > section:is(.final-cta, .industries-final-cta):last-of-type {
   }
 }
 .home-final-cta {
-  --scene: url("assets/home-cta.jpg");
+  --scene: url("assets/home-cta.webp");
 }
 .solutions-final-cta {
-  --scene: url("assets/solutions-cta.jpg");
+  --scene: url("assets/solutions-cta.webp");
 }
 .technology-final-cta {
-  --scene: url("assets/technology-cta.jpg");
+  --scene: url("assets/technology-cta.webp");
 }
 .industries-final-cta {
-  --scene: url("assets/industries-cta.jpg");
+  --scene: url("assets/industries-cta.webp");
 }
 .about-final-cta {
-  --scene: url("assets/about-cta.jpg");
+  --scene: url("assets/about-cta.webp");
 }
 .contact-brand-statement {
-  --scene: url("assets/contact-cta.jpg");
+  --scene: url("assets/contact-cta.webp");
 }
 .home-final-cta {
   --crop: 19%;
