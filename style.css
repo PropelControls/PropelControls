@@ -3353,3 +3353,38 @@ main.service-detail-page > section.service-related { background-color:var(--sect
 @media (prefers-reduced-motion: reduce) {
   .solutions-service-card { transition: none; }
 }
+
+/* Footer copyright and social link */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+}
+.footer-bottom .footer-linkedin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 24px;
+  width: 24px;
+  height: 24px;
+  color: #8dbbea;
+  text-decoration: none;
+}
+.footer-bottom .footer-linkedin svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.footer-bottom .footer-linkedin:hover {
+  color: var(--white);
+}
+.footer-bottom .footer-linkedin:focus-visible {
+  outline: 2px solid var(--blue-light);
+  outline-offset: 2px;
+}
