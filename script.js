@@ -56,11 +56,15 @@ function setupAccordion(panels, name) {
 setupAccordion(solutionPanels, "propel-solutions");
 setupAccordion(technologyPanels, "propel-technology");
 
-// Open the relevant service when arriving from a Home capability card.
+// Open a linked Technology panel, including links from Solutions.
 function revealService() {
   const service = document.getElementById(location.hash.slice(1));
   if (service?.matches("details.solution-item")) {
     closeOtherPanels(solutionPanels, service);
+    service.open = true;
+    service.scrollIntoView();
+  } else if (service?.matches("details.technology-area-item")) {
+    closeOtherPanels(technologyPanels, service);
     service.open = true;
     service.scrollIntoView();
   }
