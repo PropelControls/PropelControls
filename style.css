@@ -3332,3 +3332,24 @@ main.service-detail-page > section.service-related { background-color:var(--sect
 @media (max-width: 600px) {
   .solutions-unified-services .solutions-service-grid { grid-template-columns: 1fr; }
 }
+
+/* Make each Solutions card a single accessible linked surface, keeping its visible link. */
+.solutions-service-card { position: relative; transition: border-color .18s ease, box-shadow .18s ease; }
+.solutions-service-card > .text-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  z-index: 1;
+  cursor: pointer;
+}
+.solutions-service-card:hover,
+.solutions-service-card:focus-within {
+  border-color: var(--blue);
+  box-shadow: 0 5px 18px rgba(36, 103, 181, .12);
+}
+.solutions-service-card:focus-within { outline: 2px solid var(--blue); outline-offset: 3px; }
+.solutions-service-card:hover > .text-link { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) {
+  .solutions-service-card { transition: none; }
+}
