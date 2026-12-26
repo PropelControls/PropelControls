@@ -768,7 +768,7 @@ h1 {
 }
 .industries-page .industries-hero h1 {
   max-width: 900px;
-  font-size: clamp(38px, 4.5vw, 62px);
+  font-size: var(--hero-title-size);
   line-height: 1.08;
   margin: 0 0 18px;
 }
@@ -3309,3 +3309,8 @@ main > section:nth-of-type(odd):not(.page-hero, .final-cta, .industries-final-ct
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Contextual links and capability deep links */
+.inline-seo-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.inline-seo-link:hover, .inline-seo-link:focus-visible { color: var(--blue); }
+.solutions-engineering-card[id] { scroll-margin-top: 130px; }
