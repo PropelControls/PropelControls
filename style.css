@@ -3373,8 +3373,8 @@ main.service-detail-page > section.service-related { background-color:var(--sect
   text-decoration: none;
 }
 .footer-bottom .footer-linkedin svg {
-  width: 18px;
-  height: 18px;
+  width: 22px;
+  height: 22px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.7;
