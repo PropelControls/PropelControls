@@ -718,9 +718,11 @@ h1 {
   font-size: var(--hero-title-size);
   line-height: 1.08;
 }
-.home-page-hero .page-hero-content h1,
-.home-page-hero .page-hero-content h1 > span {
+.home-page-hero .page-hero-content h1 {
   color: var(--white);
+}
+.home-page-hero .page-hero-content h1 > span {
+  color: var(--blue-light);
 }
 .home-page-hero .page-hero-content h1 .slogan-forward {
   color: #00c2eb;
@@ -901,9 +903,6 @@ h1 {
   }
   main > .page-hero .page-hero-content h1 > span {
     color: #86baff;
-  }
-  main > .home-page-hero .page-hero-content h1 > span {
-    color: var(--white);
   }
   main > .page-hero .section-container.page-hero-content > p:not(.eyebrow) {
     max-width: 100%;
