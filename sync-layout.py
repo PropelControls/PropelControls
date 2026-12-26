@@ -25,11 +25,13 @@ def main():
     footer = template("footer").replace("YEAR_PLACEHOLDER", str(date.today().year))
     updates = {}
     for page in ROOT.glob("*.html"):
-        marker = f'data-page="{page.name}"'
+        original = page.read_text(encoding="utf-8")
+        parent = re.search(r'<main\b[^>]*\bdata-nav-parent="([^"]+)"', original)
+        active_page = parent.group(1) if parent else page.name
+        marker = f'data-page="{active_page}"'
         if header.count(marker) != 1:
             raise ValueError(f"Check the navigation entry for {page.name}")
-        current = header.replace(marker, marker + ' class="active" aria-current="page"')
-        original = page.read_text(encoding="utf-8")
+        current = header.replace(marker, marker + (' class="active"' if parent else ' class="active" aria-current="page"'))
         html = replace_block(original, "header", current)
         html = replace_block(html, "footer", footer)
         if html != original:

@@ -3314,3 +3314,24 @@ main > section:nth-of-type(odd):not(.page-hero, .final-cta, .industries-final-ct
 .inline-seo-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .inline-seo-link:hover, .inline-seo-link:focus-visible { color: var(--blue); }
 .solutions-engineering-card[id] { scroll-margin-top: 130px; }
+
+/* Dedicated engineering pages: reuse the site's shared hero, headings and cards. */
+.service-breadcrumb { display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding-block:18px; font-size:14px; color:var(--body-ink); }
+.service-breadcrumb a { color:var(--blue); text-decoration:underline; text-underline-offset:3px; }
+.service-detail-page .intro-standard { padding-top:25px; }
+.service-detail-page .service-scope .solutions-engineering-card { min-height:0; }
+.service-detail-page .service-article-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.service-detail-page .service-questions { background:var(--white); padding-block:44px; }
+.service-detail-page .service-question-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px; margin-top:24px; }
+.service-detail-page .service-question-grid h3 { font-size:19px; margin:0 0 8px; }
+.service-detail-page .service-question-grid p { margin:0; line-height:1.65; color:var(--body-ink); }
+.service-detail-page .service-related { background:#f5f8fb; padding-block:36px; }
+.service-detail-links { display:flex; flex-wrap:wrap; align-items:center; gap:12px 28px; }
+.service-detail-links .text-link { white-space:normal; text-decoration:underline; text-underline-offset:3px; }
+.service-index-links { padding-top:22px; }
+.service-detail-page .service-insight-link { margin-top:20px; }
+.service-detail-page .service-contact { background:var(--navy); color:var(--white); padding-block:44px; }
+.service-detail-page .service-contact h2 { color:var(--white); }
+.service-detail-page .service-contact p { max-width:740px; color:#dce6f0; margin:12px 0 20px; }
+.service-detail-page .service-related h2 { margin-bottom:18px; }
+@media(max-width:760px) { .service-detail-page .service-question-grid,.service-detail-page .service-article-grid { grid-template-columns:1fr; } .service-detail-links { gap:12px 20px; } }
