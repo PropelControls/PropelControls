@@ -3388,3 +3388,17 @@ main.service-detail-page > section.service-related { background-color:var(--sect
   outline: 2px solid var(--blue-light);
   outline-offset: 2px;
 }
+
+/* Homepage engagement options: use the shared engineering cards and spacing. */
+.home-support { border-top: 1px solid var(--card-border); }
+.home-support .solutions-engineering-heading { margin-bottom: 20px; }
+.home-support .solutions-engineering-heading h2 { max-width: none; }
+.home-support .solutions-engineering-grid { align-items: stretch; }
+.home-support .solutions-engineering-card { min-height: 0; height: 100%; background: var(--white); }
+.home-support .solution-icon { margin-bottom: 9px; }
+@media (max-width: 760px) {
+  .home-support .solutions-engineering-grid { grid-template-columns: 1fr; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  .home-support .solutions-engineering-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
