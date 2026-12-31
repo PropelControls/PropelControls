@@ -3402,3 +3402,41 @@ main.service-detail-page > section.service-related { background-color:var(--sect
 @media (min-width: 761px) and (max-width: 900px) {
   .home-support .solutions-engineering-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+
+/* Capability statement download — shared styling and mobile footer access. */
+.capability-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; }
+.capability-download { gap: 7px; text-align: center; max-width: 100%; white-space: normal; }
+.capability-download .capability-format { font-size: 12px; font-weight: 600; }
+.capability-download:focus-visible, .capability-preview:focus-visible {
+  outline: 2px solid var(--blue); outline-offset: 4px;
+}
+.capability-statement-layout {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 52px);
+  align-items: center;
+}
+.capability-preview { display: block; width: 100%; max-width: 160px; }
+.capability-preview img {
+  width: 100%; height: auto; border: 1px solid var(--card-border);
+  border-radius: 4px; box-shadow: 0 4px 15px rgba(7, 17, 31, .12);
+}
+.capability-statement-copy h2 {
+  color: var(--navy); font-size: var(--section-title-size); line-height: 1.2; margin: 0 0 12px;
+}
+.capability-statement-copy p { color: var(--body-ink); margin: 0 0 20px; max-width: 680px; }
+.footer-bottom .footer-capability-link {
+  margin-left: auto; color: #aebdcd; font-weight: 700; text-decoration: none;
+}
+.footer-bottom .footer-capability-link:hover { color: var(--white); text-decoration: underline; }
+.footer-bottom .footer-capability-link:focus-visible { outline: 2px solid var(--blue-light); outline-offset: 3px; }
+@media (max-width: 540px) {
+  .capability-statement-layout { grid-template-columns: 1fr; gap: 20px; }
+  .capability-preview { width: 120px; }
+  .capability-statement-copy { grid-row: 1; }
+  .footer-bottom { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; }
+  .footer-bottom .footer-capability-link { grid-column: 1 / -1; grid-row: 1; margin-left: 0; justify-self: start; }
+  .footer-bottom > span { grid-column: 1; grid-row: 2; }
+  .footer-bottom .footer-linkedin { grid-column: 2; grid-row: 2; }
+}
